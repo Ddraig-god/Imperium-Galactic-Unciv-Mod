@@ -25,7 +25,7 @@ Limitação honesta dessa escolha: o mapa continua sendo o mapa normal do Unciv 
   - **Liga dos Portos Livres** — comércio marítimo/interestelar.
 - **46 tecnologias espaciais** em 13 colunas novas da árvore depois da árvore do jogo base (Era Futura), entrando a partir de tecnologias do jogo base (*Rocketry* e *Satellites*). As 21 originais (Propulsão Orbital, Sensores Estelares, Colonização Orbital, Estaleiros Orbitais, Escudos Defletores, Mineração de Asteroides, Armas de Energia, Inteligência Artificial, Terraformação, Caças Estelares, Redes Neurais, Couraçados Espaciais, Fusão Antimatéria, Dobra Espacial, Império Galáctico e outras) ganharam uma **expansão focada em economia galáctica** com 16 tecnologias novas — Indústria Orbital Avançada, Logística Interestelar, Bancos Galácticos, Turismo Espacial, Mineração Profunda, Rotas de Dobra Comerciais, Crédito Galáctico, Corporações Interestelares, Energia de Fusão Comercial, Cadeias de Suprimento Galácticas, Mercado de Recursos, Administração de Colônias, Economia de Dados, Megaestruturas Econômicas, Padrão de Créditos Galácticos e Prosperidade Galáctica — mais a tecnologia de locomoção **Teleporte Quântico** (ver seção própria) e uma **expansão militar** com 8 tecnologias novas — Engenharia de Frotas, Armas de Destruição em Massa, Guerra Eletrônica, Defesa Planetária, Supercapitais, Singularidade Controlada, Enxames Autônomos e Matéria Estranha — que desbloqueiam as naves novas e as armas de destruição em massa (ver seção própria). Cada uma desbloqueia construções/unidades de verdade.
 - **35 unidades espaciais**: Sonda de Reconhecimento, Nave Colonizadora, Transporte Orbital, Corveta, Fragata, Caça Estelar, Cruzador, Encouraçado, **Supercruzador da Humanidade**, Porta-Naves Orbital, Nave de Suporte (cura adjacentes), Nave Furtiva (invisível a não-adjacentes), Bombardeiro Orbital, Destruidor de Asteroides, **Cargueiro Interestelar** (transporte econômico, carrega 3 unidades) e **Nave Mineradora** + 4 unidades únicas de império. A expansão militar adicionou 11 naves novas — **Interceptador Estelar** (intercepta ataques aéreos), **Drone de Combate** e **Enxame de Drones** (baratos, manutenção pela metade), **Destruidor Pesado**, **Cruzador de Batalha**, **Encouraçado de Nova Geração** (a capital genérica mais forte), **Nave-Mãe Orbital** (carrega 5 caças e repara adjacentes), **Nave de Cerco Orbital** (bônus contra cidades, fogo indireto), **Nave de Guerra Eletrônica** (intercepta e enxerga submarinos/furtivas), **Nave de Reparo Avançada** (cura 20 HP dos adjacentes) e **Nave Furtiva Avançada** (invisível, bônus de ataque) — e 4 **armas de destruição em massa** (ver seção própria). Custos/força/movimento/alcance progressivos por era, com cadeia de upgrades (Sonda → Caça, Corveta → Fragata → Cruzador → Encouraçado → Supercruzador).
-- **41 construções**: Porto Espacial, Observatório Estelar, Cúpula Colonial, Estaleiro Orbital, Gerador de Escudos (defesa da cidade), Refinaria de Asteroides, Laboratório de Energia, Núcleo de IA, Jardins Terraformados, Hangar de Caças, Rede Neural Planetária, Arcologia Orbital, Docas de Couraçados, Reator de Antimatéria, Embaixada Galáctica, Portal de Dobra, as econômicas Fábrica Orbital, Centro de Logística, Banco Galáctico, Resort Orbital, Complexo de Mineração Profunda, Porto Franco Orbital (+25% de ouro das rotas comerciais), Bolsa de Valores Orbital, Sede Corporativa Interestelar, Usina de Fusão Comercial, Hub de Suprimento Galáctico (compras 15% mais baratas), Câmara de Comércio de Recursos, Ministério das Colônias, Centro de Dados Econômicos e **Portal de Teleporte**, maravilhas **Farol da Lua Eterno**, **Trono do Império Galáctico**, **Anel Orbital** e **Banco Central Galáctico**, maravilhas nacionais Academia de Almirantes, Sede Corporativa Interestelar, Capital Econômica Galáctica e **Arsenal de Antimatéria** (habilita as armas de destruição em massa), as defesas **Abrigo Planetário** e **Bateria Anti-Orbital** + 2 construções únicas.
+- **46 construções**: Porto Espacial, Observatório Estelar, Cúpula Colonial, Estaleiro Orbital, Gerador de Escudos (defesa da cidade), Refinaria de Asteroides, Laboratório de Energia, Núcleo de IA, Jardins Terraformados, Hangar de Caças, Rede Neural Planetária, Arcologia Orbital, Docas de Couraçados, Reator de Antimatéria, Embaixada Galáctica, Portal de Dobra, as econômicas Fábrica Orbital, Centro de Logística, Banco Galáctico, Resort Orbital, Complexo de Mineração Profunda, Porto Franco Orbital (+25% de ouro das rotas comerciais), Bolsa de Valores Orbital, Sede Corporativa Interestelar, Usina de Fusão Comercial, Hub de Suprimento Galáctico (compras 15% mais baratas), Câmara de Comércio de Recursos, Ministério das Colônias, Centro de Dados Econômicos e **Portal de Teleporte**, maravilhas **Farol da Lua Eterno**, **Trono do Império Galáctico**, **Anel Orbital** e **Banco Central Galáctico**, maravilhas nacionais Academia de Almirantes, Sede Corporativa Interestelar, Capital Econômica Galáctica e **Arsenal de Antimatéria** (habilita as armas de destruição em massa), as defesas **Abrigo Planetário** e **Bateria Anti-Orbital**, 5 construções econômicas **cedo no jogo, exclusivas da dificuldade Sandbox** (Mercado de Créditos sem tecnologia, Casa de Crédito em Currency, Centro de Administração Colonial em Mathematics, Porto Comercial Livre em Compass e Observatório Econômico em Astronomy — ver seção Sandbox) + 2 construções únicas.
 - **6 recursos espaciais**: Titânio Estelar, Cristais de Dobra, Hélio-3, Antimatéria (estratégicos — exigidos pelas naves pesadas), Especiarias Estelares (luxo) e Dados Antigos (bônus de ciência), usando melhorias do jogo base (Mina, Plataforma Offshore, Plantação, Posto Comercial (*Trading post*)).
 - **Doutrina Estelar**: ramo de políticas espaciais (Exploração Profunda, Colonização Acelerada, Frotas Permanentes, Comércio Interestelar + finalizador).
 - **5 promoções espaciais**: Motores de Dobra I, Escudos Reforçados, Artilharia de Precisão, Piloto Veterano e **Salto Quântico** (teleporte entre cidades, ver abaixo).
@@ -93,7 +93,7 @@ Para construir qualquer uma delas, primeiro é preciso erguer a maravilha nacion
 
 Notas honestas:
 
-- Os recursos são **consumidos** ao construir (como o Urânio do Míssil Nuclear), então cada arma compete com suas naves pesadas pela Antimatéria e pelos Cristais de Dobra. Mesmo na Sandbox (custos a 25%), a Arma de Matéria Estranha continua cara e rara — é de propósito, para não virar spam.
+- Os recursos são **consumidos** ao construir (como o Urânio do Míssil Nuclear), então cada arma compete com suas naves pesadas pela Antimatéria e pelos Cristais de Dobra. Mesmo na Sandbox (custos a 10%), a Arma de Matéria Estranha continua cara e rara — é de propósito, para não virar spam.
 - A Bomba de Fusão Orbital é uma aeronave (como a Bomba Atômica): fica baseada numa cidade ou porta-naves e pode ser interceptada no caminho. Os mísseis/torpedo não podem ser interceptados, como no jogo base.
 - **Defesa:** a tecnologia Defesa Planetária desbloqueia o **Abrigo Planetário** (perda de população e dano à guarnição por ataques nucleares reduzidos em 75% na cidade, mesma mecânica do Abrigo Antiaéreo/Bomb Shelter do jogo base) e a **Bateria Anti-Orbital** (força e vida extras para a cidade). Construa abrigo nas cidades importantes antes de provocar quem tem arsenal.
 - Se a sua partida estiver com a opção de armas nucleares desligada nas configurações, o efeito pode mudar conforme a versão do jogo — teste na sua versão e avise se algo se comportar diferente.
@@ -101,18 +101,42 @@ Notas honestas:
 
 ## Dificuldade Sandbox
 
-Para jogar livre, construir seu império e testar as naves sem pressão, escolha a dificuldade **Sandbox** ao criar a partida nova (no seletor de dificuldade da tela de novo jogo, junto de Settler, Chieftain, Prince etc. — ela só aparece com este mod ativado).
+Para jogar livre, construir seu império e testar as naves sem pressão, escolha a dificuldade **Sandbox** ao criar a partida nova (no seletor de dificuldade da tela de novo jogo, junto de Settler, Chieftain, Prince etc. — ela só aparece com este mod ativado). Ela só entra em partida nova, não em partida já começada.
 
-O que ela muda, em relação à dificuldade mais fácil do jogo base:
+### O que ela faz, em linguagem simples (com números)
 
+Antes, a Sandbox só tinha descontos e IA fraca — bônus que quase não se veem na tela. Agora ela também dá recursos **visíveis, todo turno, só para você** (jogador humano; a IA não recebe):
+
+- **Renda por cidade, todo turno**: cada cidade sua ganha **+20 de ouro, +10 de ciência, +10 de cultura, +5 de fé, +5 de produção e +5 de comida** por turno, automaticamente.
+- **Bônus percentual em todas as suas cidades**: **+100% de ouro** (o ouro da cidade dobra), **+50% de ciência, +50% de produção e +50% de cultura**.
+- **Mesada no começo de cada turno**: **+50 de ouro, +20 de ciência e +20 de cultura** direto para você, todo turno. É para você ver o tesouro subir já nos primeiros turnos.
+- **Tudo bem mais barato para você**: pesquisa, unidades, construções e políticas custam **10% do preço normal** (antes era 25%).
 - **Felicidade de sobra**: 50 de felicidade base, +3 por recurso de luxo e infelicidade reduzida a 10% do normal.
-- **Tudo bem mais barato para você**: pesquisa, unidades, construções e políticas custam 25% do preço normal.
 - **Exército grande sem sufoco**: limite de suprimento de unidades de 50 + 10 por cidade.
 - **Começo turbinado**: você já começa com 1 Colonizador (Settler), 2 Trabalhadores (Worker) e 1 Batedor (Scout) extras.
 - **IA bem enfraquecida**: cidades da IA crescem 3× mais devagar, unidades/construções/maravilhas dela custam 3× mais, manutenção 2× mais cara, infelicidade dela dobrada, sem tecnologias grátis, sem unidades iniciais extras e sem troca de tecnologias entre IAs.
 - **Bárbaros quase inofensivos**: você tem +200% de força contra eles, eles demoram 30 turnos a mais para começar a aparecer, não entram no seu território e limpar um acampamento rende 200 de ouro (créditos).
 
-É generosa de propósito, mas sem custo zero: a partida continua funcionando normalmente, só que a seu favor.
+### Construções que dão ouro logo no começo (só na Sandbox)
+
+As construções econômicas grandes do mod (Banco Galáctico, Bolsa de Valores Orbital etc.) ficam no fim da árvore tecnológica espacial, então demoravam demais para aparecer. Por isso a Sandbox ganhou 5 construções econômicas **cedo no jogo**, baratas, sem manutenção, que **só aparecem na dificuldade Sandbox e só para o jogador humano** (não quebram as dificuldades normais):
+
+| Construção | Quando libera | O que dá |
+|---|---|---|
+| **Mercado de Créditos** | Desde o começo, sem tecnologia | +8 ouro/turno, +25% de ouro na cidade, +1 felicidade, 1 vaga de Mercador |
+| **Casa de Crédito** | Tecnologia *Currency* | +12 ouro/turno, +50% de ouro na cidade, 2 vagas de Mercador |
+| **Centro de Administração Colonial** | Tecnologia *Mathematics* | +6 ouro, +4 cultura, +4 felicidade, +4 produção por turno |
+| **Porto Comercial Livre** | Tecnologia *Compass* | +10 ouro, +3 produção por turno, +25% de ouro das rotas comerciais, conecta rotas pelo mar |
+| **Observatório Econômico** | Tecnologia *Astronomy* | +8 ouro, +8 ciência, +5 produção por turno, +25% de ciência na cidade |
+
+Onde encontrar: na tela da cidade, na lista de construções para produzir — o Mercado de Créditos já aparece na primeira cidade, sem pesquisar nada. Com os custos da Sandbox a 10%, cada uma fica pronta em poucos turnos.
+
+### Como sentir a diferença no jogo
+
+1. Atualize o mod (abaixo) e crie uma **partida nova** na dificuldade **Sandbox**.
+2. Funde a primeira cidade e olhe o topo da tela: o ouro por turno já nasce alto (+20 da cidade, dobrado pelo +100%, mais a mesada de +50 por turno).
+3. Na primeira cidade, produza o **Mercado de Créditos** — ele não pede tecnologia nenhuma.
+4. Pesquise *Currency* (baratinha na Sandbox) e construa a **Casa de Crédito** para o ouro disparar de vez.
 
 ### Como atualizar o mod (para receber a Sandbox e futuras novidades)
 
@@ -130,7 +154,7 @@ Se você instalou pelo GitHub, não precisa baixar ZIP nem mexer em pasta:
 
 ## O que foi testado
 
-- **Validação estrutural com script Python**: sintaxe de todos os JSONs e referências cruzadas conferidas — pré-requisitos de tecnologias existem, unidades únicas apontam para nações existentes, construções referenciam tecnologias/construções existentes, recursos exigidos existem, cadeia de upgrades válida, cores RGB válidas, ramo de políticas com finalizador no formato exigido. Resultado: **OK** (8 nações, 46 tecnologias, 35 unidades, 41 construções, 6 recursos, 1 ramo de políticas, 5 promoções).
+- **Validação estrutural com script Python**: sintaxe de todos os JSONs e referências cruzadas conferidas — pré-requisitos de tecnologias existem, unidades únicas apontam para nações existentes, construções referenciam tecnologias/construções existentes, recursos exigidos existem, cadeia de upgrades válida, cores RGB válidas, ramo de políticas com finalizador no formato exigido. Resultado: **OK** (8 nações, 46 tecnologias, 35 unidades, 46 construções, 6 recursos, 1 ramo de políticas, 5 promoções).
 - Formato dos arquivos conferido na documentação oficial de modding do Unciv (estrutura `jsons/`, `ModOptions.json`, nomes de arquivos e campos, tipos de unidade atuais `Ranged Water`/`Melee Water`/`Fighter`/`Bomber`) e *uniques* apenas de modelos documentados do jogo base.
 - **Não foi testado dentro do jogo** (sem Unciv executável neste ambiente de criação): o carregamento real na sua versão e o balanceamento fino só se confirmam jogando. Se algo não aparecer ou der erro ao ativar, anote a mensagem e a versão do Unciv para corrigirmos.
 
@@ -153,7 +177,7 @@ Todos os arquivos ficam em `jsons/` e são JSON editável em qualquer editor de 
 - `TileResources.json` — recursos espaciais.
 - `Policies.json` — Doutrina Estelar.
 - `UnitPromotions.json` — promoções.
-- `Difficulties.json` — dificuldade Sandbox (modificadores do jogador, da IA e dos bárbaros).
+- `Difficulties.json` — dificuldade Sandbox (modificadores do jogador, da IA e dos bárbaros, mais os bônus por turno só para o jogador humano).
 - `ModOptions.json` — opções do mod (`isBaseRuleset: false`).
 
 Próximos passos possíveis: ícones próprios (gerar o atlas na versão desktop), mais impérios, eventos/religiões espaciais, e a versão **base ruleset** completa com terrenos de espaço, eras espaciais próprias e mapa galáctico — maior, mas arriscada, por isso ficou como evolução e não como primeira entrega.

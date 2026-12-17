@@ -137,9 +137,9 @@
         "maintenance": 6,
         "science": 8,
         "gold": 5,
-        "uniques": [
-            "[+25]% [Science] [in this city]"
-        ]
+        "percentStatBonus": {
+            "science": 25
+        }
     },
     {
         "name": "Farol da Lua Eterno",
@@ -441,5 +441,78 @@
             "Destroyed when the city is captured"
         ],
         "requiredBuilding": "Gerador de Escudos"
+    },
+    {
+        "name": "Mercado de Creditos",
+        "cost": 50,
+        "maintenance": 0,
+        "gold": 8,
+        "happiness": 1,
+        "specialistSlots": {
+            "Merchant": 1
+        },
+        "percentStatBonus": {
+            "gold": 25
+        },
+        "uniques": [
+            "Only available <on [Sandbox] difficulty> <for [Human player] Civilizations>"
+        ]
+    },
+    {
+        "name": "Casa de Credito",
+        "cost": 80,
+        "requiredTech": "Currency",
+        "maintenance": 0,
+        "gold": 12,
+        "specialistSlots": {
+            "Merchant": 2
+        },
+        "percentStatBonus": {
+            "gold": 50
+        },
+        "uniques": [
+            "Only available <on [Sandbox] difficulty> <for [Human player] Civilizations>"
+        ]
+    },
+    {
+        "name": "Centro de Administracao Colonial",
+        "cost": 90,
+        "requiredTech": "Mathematics",
+        "maintenance": 0,
+        "gold": 6,
+        "culture": 4,
+        "happiness": 4,
+        "production": 4,
+        "uniques": [
+            "Only available <on [Sandbox] difficulty> <for [Human player] Civilizations>"
+        ]
+    },
+    {
+        "name": "Porto Comercial Livre",
+        "cost": 100,
+        "requiredTech": "Compass",
+        "maintenance": 0,
+        "gold": 10,
+        "production": 3,
+        "uniques": [
+            "[+25]% [Gold] from Trade Routes",
+            "Connects trade routes over water",
+            "Only available <on [Sandbox] difficulty> <for [Human player] Civilizations>"
+        ]
+    },
+    {
+        "name": "Observatorio Economico",
+        "cost": 120,
+        "requiredTech": "Astronomy",
+        "maintenance": 0,
+        "gold": 8,
+        "science": 8,
+        "production": 5,
+        "percentStatBonus": {
+            "science": 25
+        },
+        "uniques": [
+            "Only available <on [Sandbox] difficulty> <for [Human player] Civilizations>"
+        ]
     }
 ]

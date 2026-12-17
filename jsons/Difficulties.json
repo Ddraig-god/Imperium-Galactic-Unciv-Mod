@@ -16,7 +16,7 @@
         "barbarianBonus": 2,
         "barbarianSpawnDelay": 30,
         "baseHappiness": 50,
-        "buildingCostModifier": 0.25,
+        "buildingCostModifier": 0.1,
         "clearBarbarianCampReward": 200,
         "extraHappinessPerLuxury": 3,
         "name": "Sandbox",
@@ -26,11 +26,21 @@
             "Worker",
             "Scout"
         ],
-        "policyCostModifier": 0.25,
-        "researchCostModifier": 0.25,
+        "policyCostModifier": 0.1,
+        "researchCostModifier": 0.1,
         "turnBarbariansCanEnterPlayerTiles": 10000,
         "unhappinessModifier": 0.1,
-        "unitCostModifier": 0.25,
+        "uniques": [
+            "[+20 Gold, +10 Science, +10 Culture, +5 Faith, +5 Production, +5 Food] [in all cities] <for [Human player] Civilizations>",
+            "[+100]% [Gold] [in all cities] <for [Human player] Civilizations>",
+            "[+50]% [Science] [in all cities] <for [Human player] Civilizations>",
+            "[+50]% [Production] [in all cities] <for [Human player] Civilizations>",
+            "[+50]% [Culture] [in all cities] <for [Human player] Civilizations>",
+            "Gain [50] [Gold] <upon turn start> <for [Human player] Civilizations>",
+            "Gain [20] [Science] <upon turn start> <for [Human player] Civilizations>",
+            "Gain [20] [Culture] <upon turn start> <for [Human player] Civilizations>"
+        ],
+        "unitCostModifier": 0.1,
         "unitSupplyBase": 50,
         "unitSupplyPerCity": 10
     }
