@@ -399,5 +399,47 @@
             "All newly-trained [relevant] units [in this city] receive the [Salto Quantico] promotion"
         ],
         "requiredBuilding": "Portal de Dobra"
+    },
+    {
+        "name": "Arsenal de Antimateria",
+        "cost": 2500,
+        "requiredTech": "Armas de Destruicao em Massa",
+        "maintenance": 8,
+        "production": 4,
+        "science": 4,
+        "isNationalWonder": true,
+        "uniques": [
+            "Enables nuclear weapon",
+            "Triggers a global alert upon completion",
+            "Cannot be hurried"
+        ],
+        "quote": "Quem constroi o arsenal anuncia a todos que o ceu mudou."
+    },
+    {
+        "name": "Abrigo Planetario",
+        "cost": 1000,
+        "requiredTech": "Defesa Planetaria",
+        "maintenance": 4,
+        "happiness": 1,
+        "cityStrength": 20,
+        "cityHealth": 75,
+        "uniques": [
+            "Population loss from nuclear attacks [-75]% [in this city]",
+            "Damage to garrison from nuclear attacks [-75]% [in this city]"
+        ],
+        "requiredBuilding": "Gerador de Escudos"
+    },
+    {
+        "name": "Bateria Anti-Orbital",
+        "cost": 1200,
+        "requiredTech": "Defesa Planetaria",
+        "maintenance": 5,
+        "production": 3,
+        "cityStrength": 25,
+        "cityHealth": 50,
+        "uniques": [
+            "Destroyed when the city is captured"
+        ],
+        "requiredBuilding": "Gerador de Escudos"
     }
 ]

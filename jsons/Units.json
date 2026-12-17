@@ -254,5 +254,247 @@
             "No movement cost to pillage",
             "Ignores terrain cost"
         ]
+    },
+    {
+        "name": "Interceptador Estelar",
+        "unitType": "Fighter",
+        "cost": 600,
+        "movement": 8,
+        "strength": 100,
+        "rangedStrength": 115,
+        "range": 7,
+        "interceptRange": 8,
+        "requiredTech": "Cacas Estelares",
+        "requiredResource": "Titanio Estelar",
+        "uniques": [
+            "[100]% chance to intercept air attacks",
+            "[+150]% Strength <vs [Bomber] units>",
+            "Can move after attacking"
+        ]
+    },
+    {
+        "name": "Drone de Combate",
+        "unitType": "Fighter",
+        "cost": 400,
+        "movement": 8,
+        "strength": 70,
+        "rangedStrength": 85,
+        "range": 6,
+        "requiredTech": "Inteligencia Artificial",
+        "uniques": [
+            "Can move after attacking",
+            "[-50]% maintenance costs"
+        ],
+        "upgradesTo": "Enxame de Drones"
+    },
+    {
+        "name": "Enxame de Drones",
+        "unitType": "Fighter",
+        "cost": 750,
+        "movement": 9,
+        "strength": 115,
+        "rangedStrength": 135,
+        "range": 7,
+        "requiredTech": "Enxames Autonomos",
+        "requiredResource": "Cristais de Dobra",
+        "uniques": [
+            "Can move after attacking",
+            "[-50]% maintenance costs",
+            "Invisible to non-adjacent units"
+        ]
+    },
+    {
+        "name": "Destroier Pesado",
+        "unitType": "Ranged Water",
+        "cost": 950,
+        "movement": 6,
+        "strength": 120,
+        "rangedStrength": 145,
+        "range": 3,
+        "requiredTech": "Engenharia de Frotas",
+        "requiredResource": "Titanio Estelar",
+        "uniques": [
+            "Can move after attacking"
+        ],
+        "upgradesTo": "Cruzador de Batalha"
+    },
+    {
+        "name": "Cruzador de Batalha",
+        "unitType": "Ranged Water",
+        "cost": 1350,
+        "movement": 5,
+        "strength": 155,
+        "rangedStrength": 185,
+        "range": 3,
+        "requiredTech": "Engenharia de Frotas",
+        "requiredResource": "Antimateria",
+        "upgradesTo": "Encouracado de Nova Geracao"
+    },
+    {
+        "name": "Encouracado de Nova Geracao",
+        "unitType": "Ranged Water",
+        "cost": 1900,
+        "movement": 5,
+        "strength": 195,
+        "rangedStrength": 230,
+        "range": 4,
+        "requiredTech": "Supercapitais",
+        "requiredResource": "Antimateria",
+        "uniques": [
+            "Ignores terrain cost"
+        ]
+    },
+    {
+        "name": "Nave-Mae Orbital",
+        "unitType": "Aircraft Carrier",
+        "cost": 1800,
+        "movement": 5,
+        "strength": 160,
+        "rangedStrength": 110,
+        "range": 2,
+        "requiredTech": "Supercapitais",
+        "requiredResource": "Cristais de Dobra",
+        "uniques": [
+            "Can carry [5] [Fighter] units",
+            "All adjacent units heal [10] HP when healing"
+        ]
+    },
+    {
+        "name": "Nave de Cerco Orbital",
+        "unitType": "Ranged Water",
+        "cost": 1150,
+        "movement": 4,
+        "strength": 110,
+        "rangedStrength": 175,
+        "range": 4,
+        "requiredTech": "Couracados Espaciais",
+        "requiredResource": "Titanio Estelar",
+        "uniques": [
+            "[+100]% Strength <vs cities> <when attacking>"
+        ],
+        "promotions": [
+            "Indirect Fire"
+        ]
+    },
+    {
+        "name": "Nave de Guerra Eletronica",
+        "unitType": "Ranged Water",
+        "cost": 850,
+        "movement": 6,
+        "strength": 85,
+        "rangedStrength": 100,
+        "range": 3,
+        "interceptRange": 3,
+        "requiredTech": "Guerra Eletronica",
+        "requiredResource": "Cristais de Dobra",
+        "uniques": [
+            "[100]% chance to intercept air attacks",
+            "[+100]% Strength <vs [Air] units>",
+            "Can see invisible [Submarine] units"
+        ]
+    },
+    {
+        "name": "Nave de Reparo Avancada",
+        "unitType": "Melee Water",
+        "cost": 750,
+        "movement": 6,
+        "strength": 70,
+        "requiredTech": "Logistica Interestelar",
+        "uniques": [
+            "All adjacent units heal [20] HP when healing",
+            "Ignores terrain cost"
+        ]
+    },
+    {
+        "name": "Nave Furtiva Avancada",
+        "unitType": "Submarine",
+        "cost": 1100,
+        "movement": 7,
+        "strength": 120,
+        "rangedStrength": 160,
+        "range": 3,
+        "requiredTech": "Enxames Autonomos",
+        "requiredResource": "Cristais de Dobra",
+        "uniques": [
+            "Can move after attacking",
+            "[+50]% Strength <when attacking>"
+        ]
+    },
+    {
+        "name": "Torpedo de Antimateria",
+        "unitType": "Missile",
+        "movement": 1,
+        "strength": 250,
+        "rangedStrength": 250,
+        "range": 10,
+        "cost": 2000,
+        "requiredTech": "Armas de Destruicao em Massa",
+        "uniques": [
+            "Nuclear weapon of Strength [1]",
+            "Blast radius [2]",
+            "Consumes [1] [Antimateria]",
+            "Only available <if [Arsenal de Antimateria] is constructed>",
+            "[-100]% maintenance costs"
+        ],
+        "attackSound": "nuke"
+    },
+    {
+        "name": "Bomba de Fusao Orbital",
+        "unitType": "Atomic Bomber",
+        "movement": 1,
+        "strength": 350,
+        "rangedStrength": 350,
+        "range": 12,
+        "cost": 3000,
+        "requiredTech": "Armas de Destruicao em Massa",
+        "uniques": [
+            "Nuclear weapon of Strength [2]",
+            "Blast radius [2]",
+            "Consumes [2] [Antimateria]",
+            "Only available <if [Arsenal de Antimateria] is constructed>",
+            "Self-destructs when attacking"
+        ],
+        "promotions": [
+            "Evasion"
+        ],
+        "attackSound": "nuke"
+    },
+    {
+        "name": "Missil de Singularidade",
+        "unitType": "Missile",
+        "movement": 1,
+        "strength": 500,
+        "rangedStrength": 500,
+        "range": 16,
+        "cost": 4500,
+        "requiredTech": "Singularidade Controlada",
+        "uniques": [
+            "Nuclear weapon of Strength [3]",
+            "Blast radius [3]",
+            "Consumes [2] [Antimateria]",
+            "Consumes [1] [Cristais de Dobra]",
+            "Only available <if [Arsenal de Antimateria] is constructed>",
+            "[-100]% maintenance costs"
+        ],
+        "attackSound": "nuke"
+    },
+    {
+        "name": "Arma de Materia Estranha",
+        "unitType": "Missile",
+        "movement": 1,
+        "strength": 800,
+        "rangedStrength": 800,
+        "range": 20,
+        "cost": 7500,
+        "requiredTech": "Materia Estranha",
+        "uniques": [
+            "Nuclear weapon of Strength [4]",
+            "Blast radius [3]",
+            "Consumes [3] [Antimateria]",
+            "Consumes [2] [Cristais de Dobra]",
+            "Only available <if [Arsenal de Antimateria] is constructed>",
+            "[-100]% maintenance costs"
+        ],
+        "attackSound": "nuke"
     }
 ]

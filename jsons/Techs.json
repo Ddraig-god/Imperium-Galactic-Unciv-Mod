@@ -372,5 +372,96 @@
                 ]
             }
         ]
+    },
+    {
+        "columnNumber": 28,
+        "era": "Future era",
+        "techCost": 16500,
+        "buildingCost": 2600,
+        "wonderCost": 5000,
+        "techs": [
+            {
+                "name": "Engenharia de Frotas",
+                "row": 1,
+                "prerequisites": [
+                    "Couracados Espaciais",
+                    "Industria Orbital Avancada"
+                ]
+            },
+            {
+                "name": "Armas de Destruicao em Massa",
+                "row": 2,
+                "prerequisites": [
+                    "Armas de Antimateria",
+                    "Fusao Antimateria"
+                ]
+            },
+            {
+                "name": "Guerra Eletronica",
+                "row": 3,
+                "prerequisites": [
+                    "Redes Neurais",
+                    "Sensores Estelares"
+                ]
+            },
+            {
+                "name": "Defesa Planetaria",
+                "row": 5,
+                "prerequisites": [
+                    "Escudos Defletores",
+                    "Armas de Antimateria"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 29,
+        "era": "Future era",
+        "techCost": 19500,
+        "buildingCost": 3100,
+        "wonderCost": 6000,
+        "techs": [
+            {
+                "name": "Supercapitais",
+                "row": 1,
+                "prerequisites": [
+                    "Engenharia de Frotas",
+                    "Dobra Espacial"
+                ]
+            },
+            {
+                "name": "Singularidade Controlada",
+                "row": 2,
+                "prerequisites": [
+                    "Armas de Destruicao em Massa",
+                    "Teleporte Quantico"
+                ]
+            },
+            {
+                "name": "Enxames Autonomos",
+                "row": 3,
+                "prerequisites": [
+                    "Guerra Eletronica",
+                    "Inteligencia Artificial"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 30,
+        "era": "Future era",
+        "techCost": 23000,
+        "buildingCost": 3700,
+        "wonderCost": 7200,
+        "techs": [
+            {
+                "name": "Materia Estranha",
+                "row": 2,
+                "prerequisites": [
+                    "Singularidade Controlada",
+                    "Energia de Fusao Comercial"
+                ]
+            }
+        ]
     }
 ]
