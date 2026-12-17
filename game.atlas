@@ -1,0 +1,1203 @@
+
+game.png
+size: 1952, 1088
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+NationIcons/Imperio da Humanidade
+  rotate: false
+  xy: 8, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Federacao Aurelia
+  rotate: false
+  xy: 116, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Dominio Kestravia
+  rotate: false
+  xy: 224, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Republica Sylvaris
+  rotate: false
+  xy: 332, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Califado Qamar
+  rotate: false
+  xy: 440, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Coletivo Nortania
+  rotate: false
+  xy: 548, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Enxame Vexal
+  rotate: false
+  xy: 656, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Liga dos Portos Livres
+  rotate: false
+  xy: 764, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Sonda de Reconhecimento
+  rotate: false
+  xy: 872, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nave Colonizadora
+  rotate: false
+  xy: 980, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Transporte Orbital
+  rotate: false
+  xy: 1088, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Corveta Estelar
+  rotate: false
+  xy: 1196, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Fragata Estelar
+  rotate: false
+  xy: 1304, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Caca Estelar
+  rotate: false
+  xy: 1412, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Cruzador Estelar
+  rotate: false
+  xy: 1520, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Encouracado Estelar
+  rotate: false
+  xy: 1628, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Supercruzador da Humanidade
+  rotate: false
+  xy: 1736, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Porta-Naves Orbital
+  rotate: false
+  xy: 1844, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nave de Suporte
+  rotate: false
+  xy: 8, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nave Furtiva
+  rotate: false
+  xy: 116, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Bombardeiro Orbital
+  rotate: false
+  xy: 224, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Destroier de Asteroides
+  rotate: false
+  xy: 332, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Guardiao da Humanidade
+  rotate: false
+  xy: 440, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Lanca de Kestravia
+  rotate: false
+  xy: 548, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Vela de Qamar
+  rotate: false
+  xy: 656, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Mente Vexal
+  rotate: false
+  xy: 764, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Cargueiro Interestelar
+  rotate: false
+  xy: 872, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nave Mineradora
+  rotate: false
+  xy: 980, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Interceptador Estelar
+  rotate: false
+  xy: 1088, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Drone de Combate
+  rotate: false
+  xy: 1196, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Enxame de Drones
+  rotate: false
+  xy: 1304, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Destroier Pesado
+  rotate: false
+  xy: 1412, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Cruzador de Batalha
+  rotate: false
+  xy: 1520, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Encouracado de Nova Geracao
+  rotate: false
+  xy: 1628, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nave-Mae Orbital
+  rotate: false
+  xy: 1736, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nave de Cerco Orbital
+  rotate: false
+  xy: 1844, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nave de Guerra Eletronica
+  rotate: false
+  xy: 8, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nave de Reparo Avancada
+  rotate: false
+  xy: 116, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nave Furtiva Avancada
+  rotate: false
+  xy: 224, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Torpedo de Antimateria
+  rotate: false
+  xy: 332, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Bomba de Fusao Orbital
+  rotate: false
+  xy: 440, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Missil de Singularidade
+  rotate: false
+  xy: 548, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Arma de Materia Estranha
+  rotate: false
+  xy: 656, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Veiculo de Reconhecimento Hover
+  rotate: false
+  xy: 764, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Fuzileiros Espaciais
+  rotate: false
+  xy: 872, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Infantaria de Armadura Orbital
+  rotate: false
+  xy: 980, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Tanque de Plasma
+  rotate: false
+  xy: 1088, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Mech de Assalto
+  rotate: false
+  xy: 1196, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Mech Tita
+  rotate: false
+  xy: 1304, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Artilharia Orbital Movel
+  rotate: false
+  xy: 1412, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Antiaerea Movel
+  rotate: false
+  xy: 1520, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Engenheiro de Combate
+  rotate: false
+  xy: 1628, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Corveta Hover
+  rotate: false
+  xy: 1736, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Destroier Hover
+  rotate: false
+  xy: 1844, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Fragata Antigravidade
+  rotate: false
+  xy: 8, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Cruzador Atmosferico
+  rotate: false
+  xy: 116, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Encouracado Atmosferico
+  rotate: false
+  xy: 224, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nave de Transporte Hover
+  rotate: false
+  xy: 332, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Porto Espacial
+  rotate: false
+  xy: 440, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Observatorio Estelar
+  rotate: false
+  xy: 548, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Cupula Colonial
+  rotate: false
+  xy: 656, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Estaleiro Orbital
+  rotate: false
+  xy: 764, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Gerador de Escudos
+  rotate: false
+  xy: 872, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Refinaria de Asteroides
+  rotate: false
+  xy: 980, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Laboratorio de Energia
+  rotate: false
+  xy: 1088, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Nucleo de IA
+  rotate: false
+  xy: 1196, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Jardins Terraformados
+  rotate: false
+  xy: 1304, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Hangar de Cacas
+  rotate: false
+  xy: 1412, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Rede Neural Planetaria
+  rotate: false
+  xy: 1520, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Arcologia Orbital
+  rotate: false
+  xy: 1628, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Docas de Couracados
+  rotate: false
+  xy: 1736, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Reator de Antimateria
+  rotate: false
+  xy: 1844, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Embaixada Galactica
+  rotate: false
+  xy: 8, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Portal de Dobra
+  rotate: false
+  xy: 116, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Farol da Lua Eterno
+  rotate: false
+  xy: 224, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Trono do Imperio Galactico
+  rotate: false
+  xy: 332, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Academia de Almirantes
+  rotate: false
+  xy: 440, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Farol da Humanidade
+  rotate: false
+  xy: 548, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Forja Vost
+  rotate: false
+  xy: 656, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Fabrica Orbital
+  rotate: false
+  xy: 764, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Centro de Logistica
+  rotate: false
+  xy: 872, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Banco Galactico
+  rotate: false
+  xy: 980, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Resort Orbital
+  rotate: false
+  xy: 1088, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Complexo de Mineracao Profunda
+  rotate: false
+  xy: 1196, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Porto Franco Orbital
+  rotate: false
+  xy: 1304, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Bolsa de Valores Orbital
+  rotate: false
+  xy: 1412, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Sede Corporativa Interestelar
+  rotate: false
+  xy: 1520, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Usina de Fusao Comercial
+  rotate: false
+  xy: 1628, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Hub de Suprimento Galactico
+  rotate: false
+  xy: 1736, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Camara de Comercio de Recursos
+  rotate: false
+  xy: 1844, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ministerio das Colonias
+  rotate: false
+  xy: 8, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Centro de Dados Economicos
+  rotate: false
+  xy: 116, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Anel Orbital
+  rotate: false
+  xy: 224, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Banco Central Galactico
+  rotate: false
+  xy: 332, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Capital Economica Galactica
+  rotate: false
+  xy: 440, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Portal de Teleporte
+  rotate: false
+  xy: 548, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Arsenal de Antimateria
+  rotate: false
+  xy: 656, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Abrigo Planetario
+  rotate: false
+  xy: 764, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Bateria Anti-Orbital
+  rotate: false
+  xy: 872, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Mercado de Creditos
+  rotate: false
+  xy: 980, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Casa de Credito
+  rotate: false
+  xy: 1088, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Centro de Administracao Colonial
+  rotate: false
+  xy: 1196, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Porto Comercial Livre
+  rotate: false
+  xy: 1304, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Observatorio Economico
+  rotate: false
+  xy: 1412, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Propulsao Orbital
+  rotate: false
+  xy: 1520, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Sensores Estelares
+  rotate: false
+  xy: 1628, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Colonizacao Orbital
+  rotate: false
+  xy: 1736, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Cartografia Estelar
+  rotate: false
+  xy: 1844, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Estaleiros Orbitais
+  rotate: false
+  xy: 8, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Escudos Defletores
+  rotate: false
+  xy: 116, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Mineracao de Asteroides
+  rotate: false
+  xy: 224, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Armas de Energia
+  rotate: false
+  xy: 332, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Inteligencia Artificial
+  rotate: false
+  xy: 440, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Terraformacao
+  rotate: false
+  xy: 548, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Blindagem Composta
+  rotate: false
+  xy: 656, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Cacas Estelares
+  rotate: false
+  xy: 764, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Redes Neurais
+  rotate: false
+  xy: 872, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Cupulas Habitacionais
+  rotate: false
+  xy: 980, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Logistica Orbital
+  rotate: false
+  xy: 1088, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Couracados Espaciais
+  rotate: false
+  xy: 1196, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Fusao Antimateria
+  rotate: false
+  xy: 1304, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Diplomacia Galactica
+  rotate: false
+  xy: 1412, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Armas de Antimateria
+  rotate: false
+  xy: 1520, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Dobra Espacial
+  rotate: false
+  xy: 1628, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Imperio Galactico
+  rotate: false
+  xy: 1736, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Industria Orbital Avancada
+  rotate: false
+  xy: 1844, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Logistica Interestelar
+  rotate: false
+  xy: 8, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Bancos Galacticos
+  rotate: false
+  xy: 116, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Turismo Espacial
+  rotate: false
+  xy: 224, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Mineracao Profunda
+  rotate: false
+  xy: 332, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Rotas de Dobra Comerciais
+  rotate: false
+  xy: 440, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Credito Galactico
+  rotate: false
+  xy: 548, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Corporacoes Interestelares
+  rotate: false
+  xy: 656, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Teleporte Quantico
+  rotate: false
+  xy: 764, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Energia de Fusao Comercial
+  rotate: false
+  xy: 872, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Cadeias de Suprimento Galacticas
+  rotate: false
+  xy: 980, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Mercado de Recursos
+  rotate: false
+  xy: 1088, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Administracao de Colonias
+  rotate: false
+  xy: 1196, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Economia de Dados
+  rotate: false
+  xy: 1304, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Megaestruturas Economicas
+  rotate: false
+  xy: 1412, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Padrao de Creditos Galacticos
+  rotate: false
+  xy: 1520, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Prosperidade Galactica
+  rotate: false
+  xy: 1628, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Engenharia de Frotas
+  rotate: false
+  xy: 1736, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Armas de Destruicao em Massa
+  rotate: false
+  xy: 1844, 764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Guerra Eletronica
+  rotate: false
+  xy: 8, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Defesa Planetaria
+  rotate: false
+  xy: 116, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Supercapitais
+  rotate: false
+  xy: 224, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Singularidade Controlada
+  rotate: false
+  xy: 332, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Enxames Autonomos
+  rotate: false
+  xy: 440, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Materia Estranha
+  rotate: false
+  xy: 548, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Exoarmaduras e Mechs
+  rotate: false
+  xy: 656, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Propulsao Antigravidade
+  rotate: false
+  xy: 764, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Guerra Terrestre Orbital
+  rotate: false
+  xy: 872, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Frotas Atmosfericas
+  rotate: false
+  xy: 980, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Titanio Estelar
+  rotate: false
+  xy: 1088, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Cristais de Dobra
+  rotate: false
+  xy: 1196, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Helio-3
+  rotate: false
+  xy: 1304, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Antimateria
+  rotate: false
+  xy: 1412, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Especiarias Estelares
+  rotate: false
+  xy: 1520, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Dados Antigos
+  rotate: false
+  xy: 1628, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Motores de Dobra I
+  rotate: false
+  xy: 1736, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Escudos Reforcados
+  rotate: false
+  xy: 1844, 872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Artilharia de Precisao
+  rotate: false
+  xy: 8, 980
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Piloto Veterano
+  rotate: false
+  xy: 116, 980
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Salto Quantico
+  rotate: false
+  xy: 224, 980
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Doutrina Estelar
+  rotate: false
+  xy: 332, 980
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Exploracao Profunda
+  rotate: false
+  xy: 440, 980
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Colonizacao Acelerada
+  rotate: false
+  xy: 548, 980
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Frotas Permanentes
+  rotate: false
+  xy: 656, 980
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Comercio Interestelar
+  rotate: false
+  xy: 764, 980
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Doutrina Estelar Complete
+  rotate: false
+  xy: 872, 980
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1

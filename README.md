@@ -220,3 +220,14 @@ Todos os arquivos ficam em `jsons/` e são JSON editável em qualquer editor de 
 Próximos passos possíveis: ícones próprios (gerar o atlas na versão desktop), mais impérios, eventos/religiões espaciais, e a versão **base ruleset** completa com terrenos de espaço, eras espaciais próprias e mapa galáctico — maior, mas arriscada, por isso ficou como evolução e não como primeira entrega.
 
 Para publicar e baixar direto pela tela de mods: crie um repositório no GitHub com as pastas `jsons/` (e `Images/`, se houver) na raiz, adicione o tópico `unciv-mod` e baixe no jogo em **Mods → Download mod from URL** colando o endereço do repositório.
+
+
+## Ícones
+
+O mod tem 171 ícones originais desenhados por código (branco sobre fundo
+transparente, 100×100, no padrão do Unciv), cobrindo 8 impérios, 50 unidades, 46 construções, 50 tecnologias, 6 recursos, 5 promoções e 6 políticas.
+Eles ficam em `Images/` (NationIcons, UnitIcons, BuildingIcons, TechIcons,
+ResourceIcons, UnitPromotionIcons e PolicyIcons) e empacotados no atlas
+`game.png` + `game.atlas` na raiz, que é o que o jogo carrega no Android.
+O script `tools/generate_icons.py` regenera tudo e o workflow do GitHub
+`.github/workflows/generate-icons.yml` roda ele a cada atualização dos JSONs.
