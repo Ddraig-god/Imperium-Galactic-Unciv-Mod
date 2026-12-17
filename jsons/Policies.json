@@ -1,0 +1,63 @@
+[
+    {
+        "name": "Doutrina Estelar",
+        "era": "Modern era",
+        "priorities": {
+            "Scientific": 20,
+            "Domination": 10,
+            "Diplomatic": 10,
+            "Cultural": 5,
+            "Neutral": 5
+        },
+        "uniques": [
+            "[+1 Science] from every [Observatorio Estelar]"
+        ],
+        "policies": [
+            {
+                "name": "Exploracao Profunda",
+                "row": 1,
+                "column": 1,
+                "uniques": [
+                    "[+15]% Production when constructing [Ranged Water] units [in all cities]"
+                ]
+            },
+            {
+                "name": "Colonizacao Acelerada",
+                "row": 1,
+                "column": 3,
+                "uniques": [
+                    "[+10]% growth [in all cities]"
+                ]
+            },
+            {
+                "name": "Frotas Permanentes",
+                "row": 2,
+                "column": 2,
+                "requires": [
+                    "Exploracao Profunda"
+                ],
+                "uniques": [
+                    "[-15]% maintenance costs"
+                ]
+            },
+            {
+                "name": "Comercio Interestelar",
+                "row": 2,
+                "column": 4,
+                "requires": [
+                    "Colonizacao Acelerada"
+                ],
+                "uniques": [
+                    "[+20]% [Gold] from Trade Routes"
+                ]
+            },
+            {
+                "name": "Doutrina Estelar Complete",
+                "uniques": [
+                    "Empire enters a [6]-turn Golden Age",
+                    "[+1 Science] from every [Laboratorio de Energia]"
+                ]
+            }
+        ]
+    }
+]

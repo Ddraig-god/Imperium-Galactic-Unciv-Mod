@@ -1,0 +1,232 @@
+[
+    {
+        "name": "Sonda de Reconhecimento",
+        "unitType": "Ranged Water",
+        "cost": 220,
+        "movement": 6,
+        "strength": 35,
+        "rangedStrength": 45,
+        "range": 2,
+        "requiredTech": "Sensores Estelares",
+        "uniques": [
+            "Ignores terrain cost",
+            "[+1] Movement"
+        ],
+        "upgradesTo": "Caca Estelar"
+    },
+    {
+        "name": "Nave Colonizadora",
+        "unitType": "Melee Water",
+        "cost": 350,
+        "movement": 4,
+        "strength": 30,
+        "requiredTech": "Colonizacao Orbital",
+        "uniques": [
+            "Ignores terrain cost"
+        ]
+    },
+    {
+        "name": "Transporte Orbital",
+        "unitType": "Melee Water",
+        "cost": 300,
+        "movement": 5,
+        "strength": 40,
+        "requiredTech": "Propulsao Orbital",
+        "uniques": [
+            "Can carry [2] [All] units"
+        ]
+    },
+    {
+        "name": "Corveta Estelar",
+        "unitType": "Ranged Water",
+        "cost": 380,
+        "movement": 6,
+        "strength": 55,
+        "rangedStrength": 65,
+        "range": 2,
+        "requiredTech": "Estaleiros Orbitais",
+        "upgradesTo": "Fragata Estelar"
+    },
+    {
+        "name": "Fragata Estelar",
+        "unitType": "Ranged Water",
+        "cost": 520,
+        "movement": 5,
+        "strength": 75,
+        "rangedStrength": 90,
+        "range": 2,
+        "requiredTech": "Armas de Energia",
+        "requiredResource": "Titanio Estelar",
+        "upgradesTo": "Cruzador Estelar"
+    },
+    {
+        "name": "Caca Estelar",
+        "unitType": "Fighter",
+        "cost": 450,
+        "movement": 8,
+        "strength": 80,
+        "rangedStrength": 90,
+        "range": 6,
+        "requiredTech": "Cacas Estelares",
+        "uniques": [
+            "Can move after attacking"
+        ]
+    },
+    {
+        "name": "Cruzador Estelar",
+        "unitType": "Ranged Water",
+        "cost": 750,
+        "movement": 5,
+        "strength": 105,
+        "rangedStrength": 125,
+        "range": 3,
+        "requiredTech": "Couracados Espaciais",
+        "requiredResource": "Titanio Estelar",
+        "upgradesTo": "Encouracado Estelar"
+    },
+    {
+        "name": "Encouracado Estelar",
+        "unitType": "Ranged Water",
+        "cost": 1050,
+        "movement": 4,
+        "strength": 140,
+        "rangedStrength": 165,
+        "range": 3,
+        "requiredTech": "Fusao Antimateria",
+        "requiredResource": "Antimateria",
+        "upgradesTo": "Supercruzador Taylon"
+    },
+    {
+        "name": "Supercruzador Taylon",
+        "unitType": "Ranged Water",
+        "cost": 1400,
+        "movement": 5,
+        "strength": 175,
+        "rangedStrength": 205,
+        "range": 3,
+        "requiredTech": "Dobra Espacial",
+        "requiredResource": "Antimateria",
+        "uniques": [
+            "Can move after attacking",
+            "Ignores terrain cost"
+        ]
+    },
+    {
+        "name": "Porta-Naves Orbital",
+        "unitType": "Ranged Water",
+        "cost": 900,
+        "movement": 4,
+        "strength": 90,
+        "rangedStrength": 70,
+        "range": 2,
+        "requiredTech": "Cacas Estelares",
+        "uniques": [
+            "Can carry [3] [Fighter] units"
+        ]
+    },
+    {
+        "name": "Nave de Suporte",
+        "unitType": "Melee Water",
+        "cost": 420,
+        "movement": 5,
+        "strength": 45,
+        "requiredTech": "Escudos Defletores",
+        "uniques": [
+            "All adjacent units heal [10] HP when healing"
+        ]
+    },
+    {
+        "name": "Nave Furtiva",
+        "unitType": "Ranged Water",
+        "cost": 650,
+        "movement": 7,
+        "strength": 85,
+        "rangedStrength": 110,
+        "range": 2,
+        "requiredTech": "Redes Neurais",
+        "uniques": [
+            "Invisible to non-adjacent units",
+            "Can move after attacking"
+        ]
+    },
+    {
+        "name": "Bombardeiro Orbital",
+        "unitType": "Bomber",
+        "cost": 700,
+        "movement": 7,
+        "strength": 95,
+        "rangedStrength": 130,
+        "range": 6,
+        "requiredTech": "Armas de Energia",
+        "uniques": [
+            "Indirect fire"
+        ]
+    },
+    {
+        "name": "Destroier de Asteroides",
+        "unitType": "Melee Water",
+        "cost": 480,
+        "movement": 6,
+        "strength": 80,
+        "requiredTech": "Mineracao de Asteroides",
+        "uniques": [
+            "No movement cost to pillage"
+        ]
+    },
+    {
+        "name": "Guardiao da Praia da Lua",
+        "unitType": "Ranged Water",
+        "cost": 520,
+        "movement": 7,
+        "strength": 85,
+        "rangedStrength": 100,
+        "range": 2,
+        "requiredTech": "Armas de Energia",
+        "uniques": [
+            "Can move after attacking",
+            "[+1] Movement"
+        ],
+        "uniqueTo": "Imperio Taylon",
+        "replaces": "Fragata Estelar"
+    },
+    {
+        "name": "Lanca de Kestravia",
+        "unitType": "Melee Water",
+        "cost": 560,
+        "movement": 6,
+        "strength": 95,
+        "requiredTech": "Armas de Energia",
+        "uniqueTo": "Dominio Kestravia",
+        "replaces": "Destroier de Asteroides"
+    },
+    {
+        "name": "Vela de Qamar",
+        "unitType": "Ranged Water",
+        "cost": 360,
+        "movement": 8,
+        "strength": 55,
+        "rangedStrength": 65,
+        "range": 2,
+        "requiredTech": "Estaleiros Orbitais",
+        "uniques": [
+            "[+1] Movement"
+        ],
+        "uniqueTo": "Califado Qamar",
+        "replaces": "Corveta Estelar"
+    },
+    {
+        "name": "Mente Vexal",
+        "unitType": "Fighter",
+        "cost": 520,
+        "movement": 8,
+        "strength": 95,
+        "rangedStrength": 105,
+        "range": 6,
+        "requiredTech": "Inteligencia Artificial",
+        "uniques": [
+            "Can move after attacking"
+        ],
+        "uniqueTo": "Enxame Vexal",
+        "replaces": "Caca Estelar"
+    }
+]

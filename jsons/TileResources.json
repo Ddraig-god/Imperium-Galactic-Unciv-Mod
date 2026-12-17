@@ -1,0 +1,87 @@
+[
+    {
+        "name": "Titanio Estelar",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Hill",
+            "Mountain",
+            "Desert"
+        ],
+        "production": 2,
+        "improvement": "Mine",
+        "improvementStats": {
+            "production": 2
+        }
+    },
+    {
+        "name": "Cristais de Dobra",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Desert",
+            "Tundra",
+            "Snow"
+        ],
+        "science": 1,
+        "gold": 1,
+        "improvement": "Mine",
+        "improvementStats": {
+            "science": 2
+        }
+    },
+    {
+        "name": "Helio-3",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Coast",
+            "Ocean"
+        ],
+        "gold": 2,
+        "improvement": "Offshore Platform",
+        "improvementStats": {
+            "production": 2
+        }
+    },
+    {
+        "name": "Antimateria",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Mountain",
+            "Snow",
+            "Tundra"
+        ],
+        "production": 3,
+        "improvement": "Mine",
+        "improvementStats": {
+            "production": 3
+        }
+    },
+    {
+        "name": "Especiarias Estelares",
+        "resourceType": "Luxury",
+        "terrainsCanBeFoundOn": [
+            "Grassland",
+            "Plains",
+            "Jungle"
+        ],
+        "gold": 3,
+        "improvement": "Plantation",
+        "improvementStats": {
+            "gold": 2
+        }
+    },
+    {
+        "name": "Dados Antigos",
+        "resourceType": "Bonus",
+        "terrainsCanBeFoundOn": [
+            "Desert",
+            "Plains",
+            "Tundra"
+        ],
+        "science": 2,
+        "improvement": "Trading Post",
+        "improvementStats": {
+            "science": 1,
+            "gold": 1
+        }
+    }
+]

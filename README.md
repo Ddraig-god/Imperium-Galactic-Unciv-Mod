@@ -1,0 +1,103 @@
+# Imperium Galactic — Mod espacial para Unciv
+
+Mod de extensão para o **Unciv** (o jogo 4X gratuito inspirado em Civilization), com identidade original do **Imperium Galactic**: impérios interestelares disputando uma galáxia, com o **Império Taylon** — liderado por Taylon, o Herói da Praia da Lua — como protagonista.
+
+> Ouro = créditos na narrativa. Cidades = colônias/sistemas. Frotas espaciais substituem os exércitos terrestres na fase espacial do jogo.
+
+## Tipo de mod: extensão (e por quê)
+
+Este é um **mod de extensão** (`"isBaseRuleset": false` em `jsons/ModOptions.json`), não um ruleset completo. Ele **adiciona** conteúdo ao ruleset base do Unciv em vez de substituí-lo.
+
+Motivo: a documentação oficial de modding do Unciv recomenda começar por mods de extensão, porque um base ruleset precisa substituir tudo (terrenos, eras, nações, unidades, construções, tipos de unidade, geração de mapa etc.) e qualquer arquivo faltando pode quebrar a partida. Com a extensão, o jogo continua jogável do início ao fim: você desenvolve seu império normalmente e, ao chegar nas tecnologias de foguetes/satélites, abre a **árvore tecnológica espacial** com frotas, colônias orbitais e maravilhas galácticas.
+
+Limitação honesta dessa escolha: o mapa continua sendo o mapa normal do Unciv (continentes/oceanos), não um mapa literal de espaço com sistemas estelares. As naves usam os tipos navais/aéreos do jogo base (`Ranged Water`, `Melee Water`, `Fighter`, `Bomber`), então navegam pelo oceano e pelo ar. Um ruleset espacial completo com terrenos de espaço é o próximo passo possível (ver "Como expandir").
+
+## Conteúdo
+
+- **8 impérios jogáveis**, cada um com líder, bônus único, cores próprias e cidades com nomes de sistemas/planetas:
+  - **Império Taylon** (Taylon, Herói da Praia da Lua) — bônus *Maré das Estrelas*: ciência das bibliotecas e construção mais rápida de naves; unidade única **Guardião da Praia da Lua** e construção única **Farol da Praia da Lua**.
+  - **Federação Aurélia** — comércio e créditos.
+  - **Domínio Kestravia** — militar; unidade única **Lança de Kestravia**.
+  - **República Sylvaris** — crescimento e comida.
+  - **Califado Qamar** — rotas comerciais; unidade única **Vela de Qamar**.
+  - **Coletivo Nortânia** — produção; construção única **Forja Vost**.
+  - **Enxame Vexal** — mente coletiva; unidade única **Mente Vexal**.
+  - **Liga dos Portos Livres** — comércio marítimo/interestelar.
+- **21 tecnologias espaciais** em 6 colunas novas da árvore (Eras Moderna, Atômica e da Informação), entrando a partir de tecnologias do jogo base (*Rocketry*, *Satellites*, *Astronomy*): Propulsão Orbital, Sensores Estelares, Colonização Orbital, Estaleiros Orbitais, Escudos Defletores, Mineração de Asteroides, Armas de Energia, Inteligência Artificial, Terraformação, Caças Estelares, Redes Neurais, Couraçados Espaciais, Fusão Antimatéria, Dobra Espacial, Império Galáctico e outras. Cada uma desbloqueia unidades/construções de verdade.
+- **18 unidades espaciais**: Sonda de Reconhecimento, Nave Colonizadora, Transporte Orbital, Corveta, Fragata, Caça Estelar, Cruzador, Encouraçado, **Supercruzador Taylon**, Porta-Naves Orbital, Nave de Suporte (cura adjacentes), Nave Furtiva (invisível a não-adjacentes), Bombardeiro Orbital, Destruidor de Asteroides + 4 unidades únicas de império. Custos/força/movimento/alcance progressivos por era, com cadeia de upgrades (Sonda → Caça, Corveta → Fragata → Cruzador → Encouraçado → Supercruzador).
+- **21 construções**: Porto Espacial, Observatório Estelar, Cúpula Colonial, Estaleiro Orbital, Gerador de Escudos (defesa da cidade), Refinaria de Asteroides, Laboratório de Energia, Núcleo de IA, Jardins Terraformados, Hangar de Caças, Rede Neural Planetária, Arcologia Orbital, Docas de Couraçados, Reator de Antimatéria, Embaixada Galáctica, Portal de Dobra, maravilhas **Farol da Lua Eterno** e **Trono do Império Galáctico**, maravilha nacional Academia de Almirantes + 2 construções únicas.
+- **6 recursos espaciais**: Titânio Estelar, Cristais de Dobra, Hélio-3, Antimatéria (estratégicos — exigidos pelas naves pesadas), Especiarias Estelares (luxo) e Dados Antigos (bônus de ciência), usando melhorias do jogo base (Mina, Plataforma Offshore, Plantação, Posto Comercial).
+- **Doutrina Estelar**: ramo de políticas espaciais (Exploração Profunda, Colonização Acelerada, Frotas Permanentes, Comércio Interestelar + finalizador).
+- **4 promoções espaciais**: Motores de Dobra I, Escudos Reforçados, Artilharia de Precisão, Piloto Veterano.
+
+Nomes internos em português (sem acentos, para evitar problemas de codificação/referência entre arquivos); os textos de apresentação dos líderes também estão em português.
+
+## Como instalar
+
+### Android (celular)
+
+Opção A — importar o ZIP pela tela de mods (recomendado):
+
+1. Baixe o arquivo `Imperium-Galactic-Unciv-Mod.zip` para o celular.
+2. Abra o Unciv e, na tela principal, toque em **Mods**.
+3. Use a opção de baixar/importar mod a partir de arquivo/URL conforme a sua versão do jogo mostrar (o Unciv aceita ZIP de mod com uma única pasta dentro — este ZIP já vem nesse formato).
+4. Se a sua versão não mostrar importação de arquivo local, use a Opção B.
+
+Opção B — copiar a pasta manualmente:
+
+1. Extraia o ZIP; você terá a pasta `Imperium-Galactic-Unciv-Mod`.
+2. Copie essa pasta para `Android/data/com.unciv.app/files/mods/` no armazenamento do celular (crie a pasta `mods` se não existir).
+3. Abra o Unciv: na inicialização ele copia os mods dessa pasta para o armazenamento interno do jogo.
+4. Confira em **Mods** na tela principal se o mod aparece na lista.
+
+### PC (desktop)
+
+1. Extraia o ZIP.
+2. Copie a pasta `Imperium-Galactic-Unciv-Mod` para a pasta `mods/` que fica ao lado do arquivo `.jar` do Unciv (crie a pasta `mods` se não existir).
+3. Abra o jogo e confira em **Mods** na tela principal.
+
+### Ativar numa partida nova
+
+1. Na tela principal, inicie um **novo jogo**.
+2. Na configuração da partida, na seção de mods/ruleset, ative **Imperium Galactic** (nome exibido a partir da pasta do mod) junto do ruleset base.
+3. Escolha seu império — por exemplo, o **Império Taylon** — e os adversários.
+4. Jogue normalmente até pesquisar *Rocketry*, *Satellites* ou *Astronomy*: a partir daí as tecnologias espaciais aparecem na árvore e liberam portos espaciais, frotas e colônias orbitais.
+
+> Dica: para ver o conteúdo espacial mais rápido, comece numa era mais avançada nas opções da partida, se a sua versão permitir.
+
+## Compatibilidade
+
+- Feito para o ruleset base atual do Unciv (referencia tecnologias, tipos de unidade, terrenos e melhorias do jogo base pelos nomes oficiais).
+- Por ser extensão, combina com o jogo base sem substituir nada; outros mods de extensão podem coexistir, mas mods que alteram as mesmas tecnologias/unidades podem conflitar.
+- Não inclui imagens/ícones próprios: o mod é só JSON + este README, para carregar limpo também no Android (ícones de mod exigem atlas de texturas gerado na versão desktop). As unidades usam os ícones padrão do jogo.
+
+## O que foi testado
+
+- **Validação estrutural com script Python**: sintaxe de todos os JSONs e referências cruzadas conferidas — pré-requisitos de tecnologias existem, unidades únicas apontam para nações existentes, construções referenciam tecnologias/construções existentes, recursos exigidos existem, cadeia de upgrades válida, cores RGB válidas, ramo de políticas com finalizador no formato exigido. Resultado: **OK** (8 nações, 21 tecnologias, 18 unidades, 21 construções, 6 recursos, 1 ramo de políticas, 4 promoções).
+- Formato dos arquivos conferido na documentação oficial de modding do Unciv (estrutura `jsons/`, `ModOptions.json`, nomes de arquivos e campos, tipos de unidade atuais `Ranged Water`/`Melee Water`/`Fighter`/`Bomber`) e *uniques* apenas de modelos documentados do jogo base.
+- **Não foi testado dentro do jogo** (sem Unciv executável neste ambiente de criação): o carregamento real na sua versão e o balanceamento fino só se confirmam jogando. Se algo não aparecer ou der erro ao ativar, anote a mensagem e a versão do Unciv para corrigirmos.
+
+## Limitações honestas
+
+- Mapa e terrenos são os do jogo base (sem terreno "espaço"); naves navegam como unidades navais/aéreas.
+- A Nave Colonizadora é uma nave de transporte/colônia temática; fundar cidades continua sendo função do Colonizador (Settler) do jogo base.
+- Sem ícones/arte próprios nesta versão (ver Compatibilidade).
+- Personalidade de IA detalhada não foi incluída: a documentação indica que o sistema de personalidades ainda não está completo e pode quebrar mods; os impérios usam apenas a preferência de vitória documentada.
+- Balanceamento é simples e progressivo, mas não foi jogado por uma pessoa ainda.
+
+## Como editar e expandir
+
+Todos os arquivos ficam em `jsons/` e são JSON editável em qualquer editor de texto:
+
+- `Nations.json` — impérios, líderes, bônus, cores e cidades.
+- `Techs.json` — colunas/tecnologias espaciais (colunas 12–17 se fundem à árvore base).
+- `Units.json` — naves (custo, força, movimento, alcance, `uniqueTo`, `replaces`, `upgradesTo`).
+- `Buildings.json` — construções e maravilhas.
+- `TileResources.json` — recursos espaciais.
+- `Policies.json` — Doutrina Estelar.
+- `UnitPromotions.json` — promoções.
+- `ModOptions.json` — opções do mod (`isBaseRuleset: false`).
+
+Próximos passos possíveis: ícones próprios (gerar o atlas na versão desktop), mais impérios, eventos/religiões espaciais, e a versão **base ruleset** completa com terrenos de espaço, eras espaciais próprias e mapa galáctico — maior, mas arriscada, por isso ficou como evolução e não como primeira entrega.
+
+Para publicar e baixar direto pela tela de mods: crie um repositório no GitHub com as pastas `jsons/` (e `Images/`, se houver) na raiz, adicione o tópico `unciv-mod` e baixe no jogo em **Mods → Download mod from URL** colando o endereço do repositório.

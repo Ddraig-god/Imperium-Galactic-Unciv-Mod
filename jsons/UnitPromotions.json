@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Motores de Dobra I",
+        "uniques": [
+            "[+1] Movement"
+        ],
+        "unitTypes": [
+            "Ranged Water",
+            "Melee Water"
+        ],
+        "row": 1,
+        "column": 1
+    },
+    {
+        "name": "Escudos Reforcados",
+        "uniques": [
+            "[+20]% Strength <when defending>"
+        ],
+        "unitTypes": [
+            "Ranged Water",
+            "Melee Water"
+        ],
+        "row": 1,
+        "column": 2
+    },
+    {
+        "name": "Artilharia de Precisao",
+        "uniques": [
+            "[+15]% Strength <when attacking>"
+        ],
+        "unitTypes": [
+            "Ranged Water"
+        ],
+        "row": 2,
+        "column": 1,
+        "prerequisites": [
+            "Motores de Dobra I"
+        ]
+    },
+    {
+        "name": "Piloto Veterano",
+        "uniques": [
+            "Can move after attacking"
+        ],
+        "unitTypes": [
+            "Fighter",
+            "Bomber"
+        ],
+        "row": 1,
+        "column": 3
+    }
+]

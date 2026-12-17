@@ -1,0 +1,340 @@
+[
+    {
+        "name": "Imperio Taylon",
+        "leaderName": "Taylon, Heroi da Praia da Lua",
+        "preferredVictoryType": "Scientific",
+        "startBias": [
+            "Coast"
+        ],
+        "startIntroPart1": "O Imperio Taylon entra na disputa pela galaxia sob o comando de Taylon, Heroi da Praia da Lua.",
+        "startIntroPart2": "Explore, colonize sistemas, construa frotas e leve seu imperio as estrelas.",
+        "declaringWar": "Nossas frotas ja estao a caminho. Prepare-se.",
+        "attacked": "Voce escolheu a guerra. Nossos esquadroes responderao.",
+        "defeated": "Nossas estrelas se apagam... por enquanto.",
+        "introduction": "Saudacoes de um imperio entre as estrelas.",
+        "neutralHello": "Que as rotas entre nos sejam pacificas.",
+        "hateHello": "Fale rapido. Minha frota esta impaciente.",
+        "tradeRequest": "Temos creditos e recursos para negociar.",
+        "outerColor": [
+            255,
+            213,
+            0
+        ],
+        "innerColor": [
+            0,
+            90,
+            160
+        ],
+        "uniqueName": "Maré das Estrelas",
+        "uniques": [
+            "[+1 Science] from every [Library]",
+            "[+15]% Production when constructing [Ranged Water] units [in all cities]"
+        ],
+        "cities": [
+            "Praia da Lua",
+            "Farol Prime",
+            "Orla Dourada",
+            "Mare Alta",
+            "Estrela Cadente",
+            "Porto Taylon",
+            "Lua Cheia",
+            "Amanhecer",
+            "Constelacao",
+            "Ultima Onda"
+        ]
+    },
+    {
+        "name": "Federacao Aurelia",
+        "leaderName": "Imperatriz Livia Aurelia",
+        "preferredVictoryType": "Diplomatic",
+        "startBias": [
+            "Coast"
+        ],
+        "startIntroPart1": "O Federacao Aurelia entra na disputa pela galaxia sob o comando de Imperatriz Livia Aurelia.",
+        "startIntroPart2": "Explore, colonize sistemas, construa frotas e leve seu imperio as estrelas.",
+        "declaringWar": "Nossas frotas ja estao a caminho. Prepare-se.",
+        "attacked": "Voce escolheu a guerra. Nossos esquadroes responderao.",
+        "defeated": "Nossas estrelas se apagam... por enquanto.",
+        "introduction": "Saudacoes de um imperio entre as estrelas.",
+        "neutralHello": "Que as rotas entre nos sejam pacificas.",
+        "hateHello": "Fale rapido. Minha frota esta impaciente.",
+        "tradeRequest": "Temos creditos e recursos para negociar.",
+        "outerColor": [
+            212,
+            175,
+            55
+        ],
+        "innerColor": [
+            90,
+            20,
+            20
+        ],
+        "uniqueName": "Coroa Solar",
+        "uniques": [
+            "[+1 Gold] from every [Market]",
+            "[+10]% [Gold] [in all cities]"
+        ],
+        "cities": [
+            "Aurelia Prime",
+            "Sol Maior",
+            "Coroa Alta",
+            "Valdoria Nova",
+            "Trono Orbital",
+            "Luz Eterna",
+            "Porto Aureo",
+            "Estrela Rainha"
+        ]
+    },
+    {
+        "name": "Dominio Kestravia",
+        "leaderName": "Marechal Viktor Kestrel",
+        "preferredVictoryType": "Domination",
+        "startBias": [
+            "Coast"
+        ],
+        "startIntroPart1": "O Dominio Kestravia entra na disputa pela galaxia sob o comando de Marechal Viktor Kestrel.",
+        "startIntroPart2": "Explore, colonize sistemas, construa frotas e leve seu imperio as estrelas.",
+        "declaringWar": "Nossas frotas ja estao a caminho. Prepare-se.",
+        "attacked": "Voce escolheu a guerra. Nossos esquadroes responderao.",
+        "defeated": "Nossas estrelas se apagam... por enquanto.",
+        "introduction": "Saudacoes de um imperio entre as estrelas.",
+        "neutralHello": "Que as rotas entre nos sejam pacificas.",
+        "hateHello": "Fale rapido. Minha frota esta impaciente.",
+        "tradeRequest": "Temos creditos e recursos para negociar.",
+        "outerColor": [
+            180,
+            30,
+            30
+        ],
+        "innerColor": [
+            30,
+            30,
+            30
+        ],
+        "uniqueName": "Punho de Ferro Orbital",
+        "uniques": [
+            "[+15]% Production when constructing [Melee Water] units [in all cities]",
+            "[-15]% maintenance costs"
+        ],
+        "cities": [
+            "Kestravia",
+            "Fortaleza Kestrel",
+            "Muralha Negra",
+            "Ponte Alta",
+            "Setor Ferro",
+            "Base Viktor",
+            "Cinturao Vermelho",
+            "Porto de Guerra"
+        ]
+    },
+    {
+        "name": "Republica Sylvaris",
+        "leaderName": "Chanceler Mira Sylvar",
+        "preferredVictoryType": "Cultural",
+        "startBias": [
+            "Coast"
+        ],
+        "startIntroPart1": "O Republica Sylvaris entra na disputa pela galaxia sob o comando de Chanceler Mira Sylvar.",
+        "startIntroPart2": "Explore, colonize sistemas, construa frotas e leve seu imperio as estrelas.",
+        "declaringWar": "Nossas frotas ja estao a caminho. Prepare-se.",
+        "attacked": "Voce escolheu a guerra. Nossos esquadroes responderao.",
+        "defeated": "Nossas estrelas se apagam... por enquanto.",
+        "introduction": "Saudacoes de um imperio entre as estrelas.",
+        "neutralHello": "Que as rotas entre nos sejam pacificas.",
+        "hateHello": "Fale rapido. Minha frota esta impaciente.",
+        "tradeRequest": "Temos creditos e recursos para negociar.",
+        "outerColor": [
+            40,
+            180,
+            90
+        ],
+        "innerColor": [
+            10,
+            60,
+            40
+        ],
+        "uniqueName": "Jardins de Vidro",
+        "uniques": [
+            "[+1 Food] from every [Granary]",
+            "[+10]% growth [in all cities]"
+        ],
+        "cities": [
+            "Sylvaris",
+            "Jardim Orbital",
+            "Floresta Alta",
+            "Rio de Vidro",
+            "Cupula Verde",
+            "Sementeira",
+            "Porto Mira",
+            "Vale Estelar"
+        ]
+    },
+    {
+        "name": "Califado Qamar",
+        "leaderName": "Sultana Yasmin Qamar",
+        "preferredVictoryType": "Diplomatic",
+        "startBias": [
+            "Coast"
+        ],
+        "startIntroPart1": "O Califado Qamar entra na disputa pela galaxia sob o comando de Sultana Yasmin Qamar.",
+        "startIntroPart2": "Explore, colonize sistemas, construa frotas e leve seu imperio as estrelas.",
+        "declaringWar": "Nossas frotas ja estao a caminho. Prepare-se.",
+        "attacked": "Voce escolheu a guerra. Nossos esquadroes responderao.",
+        "defeated": "Nossas estrelas se apagam... por enquanto.",
+        "introduction": "Saudacoes de um imperio entre as estrelas.",
+        "neutralHello": "Que as rotas entre nos sejam pacificas.",
+        "hateHello": "Fale rapido. Minha frota esta impaciente.",
+        "tradeRequest": "Temos creditos e recursos para negociar.",
+        "outerColor": [
+            0,
+            150,
+            150
+        ],
+        "innerColor": [
+            240,
+            230,
+            200
+        ],
+        "uniqueName": "Rotas da Lua Crescente",
+        "uniques": [
+            "[+2 Gold] from each Trade Route",
+            "[+1 Science] from every [University]"
+        ],
+        "cities": [
+            "Qamar",
+            "Lua Crescente",
+            "Oasis Orbital",
+            "Porto Yasmin",
+            "Caravana Estelar",
+            "Mercado Alto",
+            "Estrela do Deserto",
+            "Farol Qamar"
+        ]
+    },
+    {
+        "name": "Coletivo Nortania",
+        "leaderName": "Primeira Engenheira Ingrid Vost",
+        "preferredVictoryType": "Scientific",
+        "startBias": [
+            "Coast"
+        ],
+        "startIntroPart1": "O Coletivo Nortania entra na disputa pela galaxia sob o comando de Primeira Engenheira Ingrid Vost.",
+        "startIntroPart2": "Explore, colonize sistemas, construa frotas e leve seu imperio as estrelas.",
+        "declaringWar": "Nossas frotas ja estao a caminho. Prepare-se.",
+        "attacked": "Voce escolheu a guerra. Nossos esquadroes responderao.",
+        "defeated": "Nossas estrelas se apagam... por enquanto.",
+        "introduction": "Saudacoes de um imperio entre as estrelas.",
+        "neutralHello": "Que as rotas entre nos sejam pacificas.",
+        "hateHello": "Fale rapido. Minha frota esta impaciente.",
+        "tradeRequest": "Temos creditos e recursos para negociar.",
+        "outerColor": [
+            120,
+            180,
+            255
+        ],
+        "innerColor": [
+            240,
+            240,
+            240
+        ],
+        "uniqueName": "Forjas do Norte",
+        "uniques": [
+            "[+1 Production] from every [Workshop]",
+            "[+10]% [Production] [in all cities]"
+        ],
+        "cities": [
+            "Nortania",
+            "Forja Prime",
+            "Gelo Orbital",
+            "Porto Ingrid",
+            "Mina Profunda",
+            "Estaleiro Norte",
+            "Aurora Alta",
+            "Setor Frio"
+        ]
+    },
+    {
+        "name": "Enxame Vexal",
+        "leaderName": "Rainha-Mae Vexal",
+        "preferredVictoryType": "Domination",
+        "startBias": [
+            "Coast"
+        ],
+        "startIntroPart1": "O Enxame Vexal entra na disputa pela galaxia sob o comando de Rainha-Mae Vexal.",
+        "startIntroPart2": "Explore, colonize sistemas, construa frotas e leve seu imperio as estrelas.",
+        "declaringWar": "Nossas frotas ja estao a caminho. Prepare-se.",
+        "attacked": "Voce escolheu a guerra. Nossos esquadroes responderao.",
+        "defeated": "Nossas estrelas se apagam... por enquanto.",
+        "introduction": "Saudacoes de um imperio entre as estrelas.",
+        "neutralHello": "Que as rotas entre nos sejam pacificas.",
+        "hateHello": "Fale rapido. Minha frota esta impaciente.",
+        "tradeRequest": "Temos creditos e recursos para negociar.",
+        "outerColor": [
+            140,
+            60,
+            200
+        ],
+        "innerColor": [
+            20,
+            0,
+            40
+        ],
+        "uniqueName": "Mente Coletiva",
+        "uniques": [
+            "[+10]% Production when constructing [Fighter] units [in all cities]",
+            "[-10]% unhappiness from the number of cities"
+        ],
+        "cities": [
+            "Vexal Prime",
+            "Colmeia Alta",
+            "Ninho Orbital",
+            "Setor Roxo",
+            "Mente Central",
+            "Casulo Maior",
+            "Porto Vexal",
+            "Nebulosa Roxa"
+        ]
+    },
+    {
+        "name": "Liga dos Portos Livres",
+        "leaderName": "Capitao Rafael Maralto",
+        "preferredVictoryType": "Diplomatic",
+        "startBias": [
+            "Coast"
+        ],
+        "startIntroPart1": "O Liga dos Portos Livres entra na disputa pela galaxia sob o comando de Capitao Rafael Maralto.",
+        "startIntroPart2": "Explore, colonize sistemas, construa frotas e leve seu imperio as estrelas.",
+        "declaringWar": "Nossas frotas ja estao a caminho. Prepare-se.",
+        "attacked": "Voce escolheu a guerra. Nossos esquadroes responderao.",
+        "defeated": "Nossas estrelas se apagam... por enquanto.",
+        "introduction": "Saudacoes de um imperio entre as estrelas.",
+        "neutralHello": "Que as rotas entre nos sejam pacificas.",
+        "hateHello": "Fale rapido. Minha frota esta impaciente.",
+        "tradeRequest": "Temos creditos e recursos para negociar.",
+        "outerColor": [
+            255,
+            140,
+            0
+        ],
+        "innerColor": [
+            0,
+            80,
+            120
+        ],
+        "uniqueName": "Bandeira Livre",
+        "uniques": [
+            "[+1 Gold] from every [Harbor]",
+            "[+15]% [Gold] from Trade Routes"
+        ],
+        "cities": [
+            "Porto Livre",
+            "Maralto",
+            "Ancoradouro",
+            "Ilha Franca",
+            "Rota Aberta",
+            "Farol Rafael",
+            "Baia das Velas",
+            "Estacao Livre"
+        ]
+    }
+]

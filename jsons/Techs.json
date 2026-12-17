@@ -1,0 +1,208 @@
+[
+    {
+        "columnNumber": 12,
+        "era": "Modern era",
+        "techCost": 2200,
+        "buildingCost": 500,
+        "wonderCost": 900,
+        "techs": [
+            {
+                "name": "Propulsao Orbital",
+                "row": 1,
+                "prerequisites": [
+                    "Rocketry"
+                ]
+            },
+            {
+                "name": "Sensores Estelares",
+                "row": 3,
+                "prerequisites": [
+                    "Satellites"
+                ]
+            },
+            {
+                "name": "Colonizacao Orbital",
+                "row": 5,
+                "prerequisites": [
+                    "Astronomy"
+                ]
+            },
+            {
+                "name": "Cartografia Estelar",
+                "row": 2,
+                "prerequisites": [
+                    "Astronomy"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 13,
+        "era": "Atomic era",
+        "techCost": 2800,
+        "buildingCost": 600,
+        "wonderCost": 1100,
+        "techs": [
+            {
+                "name": "Estaleiros Orbitais",
+                "row": 1,
+                "prerequisites": [
+                    "Propulsao Orbital"
+                ]
+            },
+            {
+                "name": "Escudos Defletores",
+                "row": 3,
+                "prerequisites": [
+                    "Sensores Estelares"
+                ]
+            },
+            {
+                "name": "Mineracao de Asteroides",
+                "row": 5,
+                "prerequisites": [
+                    "Colonizacao Orbital"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 14,
+        "era": "Atomic era",
+        "techCost": 3400,
+        "buildingCost": 700,
+        "wonderCost": 1300,
+        "techs": [
+            {
+                "name": "Armas de Energia",
+                "row": 1,
+                "prerequisites": [
+                    "Estaleiros Orbitais"
+                ]
+            },
+            {
+                "name": "Inteligencia Artificial",
+                "row": 3,
+                "prerequisites": [
+                    "Escudos Defletores"
+                ]
+            },
+            {
+                "name": "Terraformacao",
+                "row": 5,
+                "prerequisites": [
+                    "Mineracao de Asteroides"
+                ]
+            },
+            {
+                "name": "Blindagem Composta",
+                "row": 2,
+                "prerequisites": [
+                    "Escudos Defletores"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 15,
+        "era": "Information era",
+        "techCost": 4200,
+        "buildingCost": 850,
+        "wonderCost": 1600,
+        "techs": [
+            {
+                "name": "Cacas Estelares",
+                "row": 1,
+                "prerequisites": [
+                    "Armas de Energia"
+                ]
+            },
+            {
+                "name": "Redes Neurais",
+                "row": 3,
+                "prerequisites": [
+                    "Inteligencia Artificial"
+                ]
+            },
+            {
+                "name": "Cupulas Habitacionais",
+                "row": 5,
+                "prerequisites": [
+                    "Terraformacao"
+                ]
+            },
+            {
+                "name": "Logistica Orbital",
+                "row": 2,
+                "prerequisites": [
+                    "Inteligencia Artificial"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 16,
+        "era": "Information era",
+        "techCost": 5200,
+        "buildingCost": 1000,
+        "wonderCost": 1900,
+        "techs": [
+            {
+                "name": "Couracados Espaciais",
+                "row": 1,
+                "prerequisites": [
+                    "Cacas Estelares"
+                ]
+            },
+            {
+                "name": "Fusao Antimateria",
+                "row": 3,
+                "prerequisites": [
+                    "Redes Neurais"
+                ]
+            },
+            {
+                "name": "Diplomacia Galactica",
+                "row": 5,
+                "prerequisites": [
+                    "Cupulas Habitacionais"
+                ]
+            },
+            {
+                "name": "Armas de Antimateria",
+                "row": 2,
+                "prerequisites": [
+                    "Redes Neurais"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 17,
+        "era": "Information era",
+        "techCost": 6500,
+        "buildingCost": 1200,
+        "wonderCost": 2300,
+        "techs": [
+            {
+                "name": "Dobra Espacial",
+                "row": 2,
+                "prerequisites": [
+                    "Couracados Espaciais",
+                    "Fusao Antimateria"
+                ]
+            },
+            {
+                "name": "Imperio Galactico",
+                "row": 4,
+                "prerequisites": [
+                    "Dobra Espacial",
+                    "Diplomacia Galactica"
+                ],
+                "uniques": [
+                    "Empire enters a [8]-turn Golden Age"
+                ]
+            }
+        ]
+    }
+]
