@@ -94,10 +94,10 @@
         "range": 3,
         "requiredTech": "Fusao Antimateria",
         "requiredResource": "Antimateria",
-        "upgradesTo": "Supercruzador Taylon"
+        "upgradesTo": "Supercruzador da Humanidade"
     },
     {
-        "name": "Supercruzador Taylon",
+        "name": "Supercruzador da Humanidade",
         "unitType": "Ranged Water",
         "cost": 1400,
         "movement": 5,
@@ -174,7 +174,7 @@
         ]
     },
     {
-        "name": "Guardiao da Praia da Lua",
+        "name": "Guardiao da Humanidade",
         "unitType": "Ranged Water",
         "cost": 520,
         "movement": 7,
@@ -186,7 +186,7 @@
             "Can move after attacking",
             "[+1] Movement"
         ],
-        "uniqueTo": "Imperio Taylon",
+        "uniqueTo": "Imperio da Humanidade",
         "replaces": "Fragata Estelar"
     },
     {

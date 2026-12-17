@@ -1,6 +1,6 @@
 # Imperium Galactic — Mod espacial para Unciv
 
-Mod de extensão para o **Unciv** (o jogo 4X gratuito inspirado em Civilization), com identidade original do **Imperium Galactic**: impérios interestelares disputando uma galáxia, com o **Império Taylon** — liderado por Taylon, o Herói da Praia da Lua — como protagonista.
+Mod de extensão para o **Unciv** (o jogo 4X gratuito inspirado em Civilization), com identidade original do **Imperium Galactic**: impérios interestelares disputando uma galáxia, com o **Império da Humanidade** — liderado pela Imperatriz Helena Terranova — como protagonista.
 
 > Ouro = créditos na narrativa. Cidades = colônias/sistemas. Frotas espaciais substituem os exércitos terrestres na fase espacial do jogo.
 
@@ -15,7 +15,7 @@ Limitação honesta dessa escolha: o mapa continua sendo o mapa normal do Unciv 
 ## Conteúdo
 
 - **8 impérios jogáveis**, cada um com líder, bônus único, cores próprias e cidades com nomes de sistemas/planetas:
-  - **Império Taylon** (Taylon, Herói da Praia da Lua) — bônus *Maré das Estrelas*: ciência das bibliotecas e construção mais rápida de naves; unidade única **Guardião da Praia da Lua** e construção única **Farol da Praia da Lua**.
+  - **Império da Humanidade** (Imperatriz Helena Terranova) — bônus *Destino da Humanidade*: ciência das bibliotecas e construção mais rápida de naves; unidade única **Guardião da Humanidade** e construção única **Farol da Humanidade**.
   - **Federação Aurélia** — comércio e créditos.
   - **Domínio Kestravia** — militar; unidade única **Lança de Kestravia**.
   - **República Sylvaris** — crescimento e comida.
@@ -23,10 +23,10 @@ Limitação honesta dessa escolha: o mapa continua sendo o mapa normal do Unciv 
   - **Coletivo Nortânia** — produção; construção única **Forja Vost**.
   - **Enxame Vexal** — mente coletiva; unidade única **Mente Vexal**.
   - **Liga dos Portos Livres** — comércio marítimo/interestelar.
-- **21 tecnologias espaciais** em 6 colunas novas da árvore (Eras Moderna, Atômica e da Informação), entrando a partir de tecnologias do jogo base (*Rocketry*, *Satellites*, *Astronomy*): Propulsão Orbital, Sensores Estelares, Colonização Orbital, Estaleiros Orbitais, Escudos Defletores, Mineração de Asteroides, Armas de Energia, Inteligência Artificial, Terraformação, Caças Estelares, Redes Neurais, Couraçados Espaciais, Fusão Antimatéria, Dobra Espacial, Império Galáctico e outras. Cada uma desbloqueia unidades/construções de verdade.
-- **18 unidades espaciais**: Sonda de Reconhecimento, Nave Colonizadora, Transporte Orbital, Corveta, Fragata, Caça Estelar, Cruzador, Encouraçado, **Supercruzador Taylon**, Porta-Naves Orbital, Nave de Suporte (cura adjacentes), Nave Furtiva (invisível a não-adjacentes), Bombardeiro Orbital, Destruidor de Asteroides + 4 unidades únicas de império. Custos/força/movimento/alcance progressivos por era, com cadeia de upgrades (Sonda → Caça, Corveta → Fragata → Cruzador → Encouraçado → Supercruzador).
+- **21 tecnologias espaciais** em 6 colunas novas da árvore depois da árvore do jogo base (Era Futura), entrando a partir de tecnologias do jogo base (*Rocketry* e *Satellites*): Propulsão Orbital, Sensores Estelares, Colonização Orbital, Estaleiros Orbitais, Escudos Defletores, Mineração de Asteroides, Armas de Energia, Inteligência Artificial, Terraformação, Caças Estelares, Redes Neurais, Couraçados Espaciais, Fusão Antimatéria, Dobra Espacial, Império Galáctico e outras. Cada uma desbloqueia unidades/construções de verdade.
+- **18 unidades espaciais**: Sonda de Reconhecimento, Nave Colonizadora, Transporte Orbital, Corveta, Fragata, Caça Estelar, Cruzador, Encouraçado, **Supercruzador da Humanidade**, Porta-Naves Orbital, Nave de Suporte (cura adjacentes), Nave Furtiva (invisível a não-adjacentes), Bombardeiro Orbital, Destruidor de Asteroides + 4 unidades únicas de império. Custos/força/movimento/alcance progressivos por era, com cadeia de upgrades (Sonda → Caça, Corveta → Fragata → Cruzador → Encouraçado → Supercruzador).
 - **21 construções**: Porto Espacial, Observatório Estelar, Cúpula Colonial, Estaleiro Orbital, Gerador de Escudos (defesa da cidade), Refinaria de Asteroides, Laboratório de Energia, Núcleo de IA, Jardins Terraformados, Hangar de Caças, Rede Neural Planetária, Arcologia Orbital, Docas de Couraçados, Reator de Antimatéria, Embaixada Galáctica, Portal de Dobra, maravilhas **Farol da Lua Eterno** e **Trono do Império Galáctico**, maravilha nacional Academia de Almirantes + 2 construções únicas.
-- **6 recursos espaciais**: Titânio Estelar, Cristais de Dobra, Hélio-3, Antimatéria (estratégicos — exigidos pelas naves pesadas), Especiarias Estelares (luxo) e Dados Antigos (bônus de ciência), usando melhorias do jogo base (Mina, Plataforma Offshore, Plantação, Posto Comercial).
+- **6 recursos espaciais**: Titânio Estelar, Cristais de Dobra, Hélio-3, Antimatéria (estratégicos — exigidos pelas naves pesadas), Especiarias Estelares (luxo) e Dados Antigos (bônus de ciência), usando melhorias do jogo base (Mina, Plataforma Offshore, Plantação, Posto Comercial (*Trading post*)).
 - **Doutrina Estelar**: ramo de políticas espaciais (Exploração Profunda, Colonização Acelerada, Frotas Permanentes, Comércio Interestelar + finalizador).
 - **4 promoções espaciais**: Motores de Dobra I, Escudos Reforçados, Artilharia de Precisão, Piloto Veterano.
 - **Dificuldade Sandbox** (`jsons/Difficulties.json`): modo livre para construir e testar sem pressão, bem mais fácil que a dificuldade mais fácil do jogo base. Ver a seção própria abaixo.
@@ -61,8 +61,8 @@ Opção B — copiar a pasta manualmente:
 
 1. Na tela principal, inicie um **novo jogo**.
 2. Na configuração da partida, na seção de mods/ruleset, ative **Imperium Galactic** (nome exibido a partir da pasta do mod) junto do ruleset base.
-3. Escolha seu império — por exemplo, o **Império Taylon** — e os adversários.
-4. Jogue normalmente até pesquisar *Rocketry*, *Satellites* ou *Astronomy*: a partir daí as tecnologias espaciais aparecem na árvore e liberam portos espaciais, frotas e colônias orbitais.
+3. Escolha seu império — por exemplo, o **Império da Humanidade** — e os adversários.
+4. Jogue normalmente até pesquisar *Rocketry* e *Satellites*: a partir daí as tecnologias espaciais aparecem na árvore e liberam portos espaciais, frotas e colônias orbitais.
 
 > Dica: para ver o conteúdo espacial mais rápido, comece numa era mais avançada nas opções da partida, se a sua versão permitir.
 
@@ -114,7 +114,7 @@ Se você instalou pelo GitHub, não precisa baixar ZIP nem mexer em pasta:
 Todos os arquivos ficam em `jsons/` e são JSON editável em qualquer editor de texto:
 
 - `Nations.json` — impérios, líderes, bônus, cores e cidades.
-- `Techs.json` — colunas/tecnologias espaciais (colunas 12–17 se fundem à árvore base).
+- `Techs.json` — colunas/tecnologias espaciais (colunas 18–23, depois da árvore base, sem colidir com tecnologias do jogo base).
 - `Units.json` — naves (custo, força, movimento, alcance, `uniqueTo`, `replaces`, `upgradesTo`).
 - `Buildings.json` — construções e maravilhas.
 - `TileResources.json` — recursos espaciais.

@@ -1,7 +1,7 @@
 [
     {
-        "columnNumber": 12,
-        "era": "Modern era",
+        "columnNumber": 18,
+        "era": "Future era",
         "techCost": 2200,
         "buildingCost": 500,
         "wonderCost": 900,
@@ -24,21 +24,21 @@
                 "name": "Colonizacao Orbital",
                 "row": 5,
                 "prerequisites": [
-                    "Astronomy"
+                    "Rocketry"
                 ]
             },
             {
                 "name": "Cartografia Estelar",
                 "row": 2,
                 "prerequisites": [
-                    "Astronomy"
+                    "Satellites"
                 ]
             }
         ]
     },
     {
-        "columnNumber": 13,
-        "era": "Atomic era",
+        "columnNumber": 19,
+        "era": "Future era",
         "techCost": 2800,
         "buildingCost": 600,
         "wonderCost": 1100,
@@ -67,8 +67,8 @@
         ]
     },
     {
-        "columnNumber": 14,
-        "era": "Atomic era",
+        "columnNumber": 20,
+        "era": "Future era",
         "techCost": 3400,
         "buildingCost": 700,
         "wonderCost": 1300,
@@ -104,8 +104,8 @@
         ]
     },
     {
-        "columnNumber": 15,
-        "era": "Information era",
+        "columnNumber": 21,
+        "era": "Future era",
         "techCost": 4200,
         "buildingCost": 850,
         "wonderCost": 1600,
@@ -141,8 +141,8 @@
         ]
     },
     {
-        "columnNumber": 16,
-        "era": "Information era",
+        "columnNumber": 22,
+        "era": "Future era",
         "techCost": 5200,
         "buildingCost": 1000,
         "wonderCost": 1900,
@@ -178,8 +178,8 @@
         ]
     },
     {
-        "columnNumber": 17,
-        "era": "Information era",
+        "columnNumber": 23,
+        "era": "Future era",
         "techCost": 6500,
         "buildingCost": 1200,
         "wonderCost": 2300,

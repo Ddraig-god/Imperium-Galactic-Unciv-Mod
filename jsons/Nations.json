@@ -1,17 +1,17 @@
 [
     {
-        "name": "Imperio Taylon",
-        "leaderName": "Taylon, Heroi da Praia da Lua",
+        "name": "Imperio da Humanidade",
+        "leaderName": "Imperatriz Helena Terranova",
         "preferredVictoryType": "Scientific",
         "startBias": [
             "Coast"
         ],
-        "startIntroPart1": "O Imperio Taylon entra na disputa pela galaxia sob o comando de Taylon, Heroi da Praia da Lua.",
-        "startIntroPart2": "Explore, colonize sistemas, construa frotas e leve seu imperio as estrelas.",
+        "startIntroPart1": "O Imperio da Humanidade entra na disputa pela galaxia sob o comando da Imperatriz Helena Terranova, herdeira das primeiras colonias humanas entre as estrelas.",
+        "startIntroPart2": "Explore novos sistemas, funde colonias, construa frotas e leve a Humanidade as estrelas.",
         "declaringWar": "Nossas frotas ja estao a caminho. Prepare-se.",
         "attacked": "Voce escolheu a guerra. Nossos esquadroes responderao.",
         "defeated": "Nossas estrelas se apagam... por enquanto.",
-        "introduction": "Saudacoes de um imperio entre as estrelas.",
+        "introduction": "Saudacoes do Imperio da Humanidade, filho da Terra e senhor das rotas estelares.",
         "neutralHello": "Que as rotas entre nos sejam pacificas.",
         "hateHello": "Fale rapido. Minha frota esta impaciente.",
         "tradeRequest": "Temos creditos e recursos para negociar.",
@@ -25,22 +25,22 @@
             90,
             160
         ],
-        "uniqueName": "Maré das Estrelas",
+        "uniqueName": "Destino da Humanidade",
         "uniques": [
             "[+1 Science] from every [Library]",
             "[+15]% Production when constructing [Ranged Water] units [in all cities]"
         ],
         "cities": [
-            "Praia da Lua",
-            "Farol Prime",
-            "Orla Dourada",
-            "Mare Alta",
-            "Estrela Cadente",
-            "Porto Taylon",
-            "Lua Cheia",
-            "Amanhecer",
-            "Constelacao",
-            "Ultima Onda"
+            "Terra Prime",
+            "Nova Terra",
+            "Porto Terra",
+            "Aurora Humana",
+            "Colonia Terranova",
+            "Horizonte",
+            "Nova Esperanca",
+            "Porto Solar",
+            "Estrela Humana",
+            "Ultima Fronteira"
         ]
     },
     {

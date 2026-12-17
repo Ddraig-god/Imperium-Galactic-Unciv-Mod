@@ -173,14 +173,14 @@
         "isNationalWonder": true
     },
     {
-        "name": "Farol da Praia da Lua",
+        "name": "Farol da Humanidade",
         "cost": 400,
         "requiredTech": "Colonizacao Orbital",
         "maintenance": 1,
         "culture": 3,
         "science": 2,
         "happiness": 2,
-        "uniqueTo": "Imperio Taylon"
+        "uniqueTo": "Imperio da Humanidade"
     },
     {
         "name": "Forja Vost",

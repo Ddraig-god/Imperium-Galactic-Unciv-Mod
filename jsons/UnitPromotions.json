@@ -9,7 +9,7 @@
             "Melee Water"
         ],
         "row": 1,
-        "column": 1
+        "column": 27
     },
     {
         "name": "Escudos Reforcados",
@@ -21,7 +21,7 @@
             "Melee Water"
         ],
         "row": 1,
-        "column": 2
+        "column": 28
     },
     {
         "name": "Artilharia de Precisao",
@@ -32,7 +32,7 @@
             "Ranged Water"
         ],
         "row": 2,
-        "column": 1,
+        "column": 27,
         "prerequisites": [
             "Motores de Dobra I"
         ]
@@ -47,6 +47,6 @@
             "Bomber"
         ],
         "row": 1,
-        "column": 3
+        "column": 29
     }
 ]
