@@ -229,5 +229,4 @@ transparente, 100×100, no padrão do Unciv), cobrindo 8 impérios, 50 unidades,
 Eles ficam em `Images/` (NationIcons, UnitIcons, BuildingIcons, TechIcons,
 ResourceIcons, UnitPromotionIcons e PolicyIcons) e empacotados no atlas
 `game.png` + `game.atlas` na raiz, que é o que o jogo carrega no Android.
-O script `tools/generate_icons.py` regenera tudo e o workflow do GitHub
-`.github/workflows/generate-icons.yml` roda ele a cada atualização dos JSONs.
+O script `tools/generate_icons.py` regenera todos os ícones e o atlas.
