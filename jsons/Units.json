@@ -496,5 +496,236 @@
             "[-100]% maintenance costs"
         ],
         "attackSound": "nuke"
+    },
+    {
+        "name": "Veiculo de Reconhecimento Hover",
+        "unitType": "Scout",
+        "cost": 450,
+        "movement": 6,
+        "strength": 70,
+        "requiredTech": "Sensores Estelares",
+        "uniques": [
+            "Ignores terrain cost",
+            "[+2] Sight"
+        ],
+        "attackSound": "machinegun"
+    },
+    {
+        "name": "Fuzileiros Espaciais",
+        "unitType": "Gunpowder",
+        "cost": 550,
+        "movement": 3,
+        "strength": 95,
+        "requiredTech": "Armas de Energia",
+        "upgradesTo": "Infantaria de Armadura Orbital",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Infantaria de Armadura Orbital",
+        "unitType": "Gunpowder",
+        "cost": 800,
+        "movement": 3,
+        "strength": 130,
+        "requiredTech": "Exoarmaduras e Mechs",
+        "uniques": [
+            "[+25]% Strength <when defending>"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Tanque de Plasma",
+        "unitType": "Armored",
+        "cost": 900,
+        "movement": 5,
+        "strength": 140,
+        "requiredTech": "Blindagem Composta",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "upgradesTo": "Mech de Assalto",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Mech de Assalto",
+        "unitType": "Armored",
+        "cost": 1300,
+        "movement": 4,
+        "strength": 175,
+        "requiredTech": "Exoarmaduras e Mechs",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "upgradesTo": "Mech Tita",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Mech Tita",
+        "unitType": "Armored",
+        "cost": 2100,
+        "movement": 3,
+        "strength": 230,
+        "requiredTech": "Guerra Terrestre Orbital",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[+33]% Strength <vs cities>"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Artilharia Orbital Movel",
+        "unitType": "Siege",
+        "cost": 1000,
+        "movement": 3,
+        "strength": 65,
+        "rangedStrength": 150,
+        "range": 3,
+        "requiredTech": "Couracados Espaciais",
+        "uniques": [
+            "[+200]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "[-1] Sight"
+        ],
+        "promotions": [
+            "Indirect Fire"
+        ],
+        "attackSound": "artillery"
+    },
+    {
+        "name": "Antiaerea Movel",
+        "unitType": "Gunpowder",
+        "cost": 750,
+        "movement": 4,
+        "strength": 90,
+        "interceptRange": 2,
+        "requiredTech": "Guerra Eletronica",
+        "uniques": [
+            "[100]% chance to intercept air attacks",
+            "[+150]% Strength <vs [Air] units>",
+            "[+150]% Strength <vs [Helicopter] units>"
+        ],
+        "attackSound": "missile"
+    },
+    {
+        "name": "Engenheiro de Combate",
+        "unitType": "Gunpowder",
+        "cost": 650,
+        "movement": 3,
+        "strength": 80,
+        "requiredTech": "Logistica Orbital",
+        "uniques": [
+            "All adjacent units heal [+15] HP when healing",
+            "No movement cost to pillage"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Corveta Hover",
+        "unitType": "Armored",
+        "cost": 650,
+        "movement": 6,
+        "strength": 95,
+        "requiredTech": "Propulsao Antigravidade",
+        "uniques": [
+            "May travel on Water tiles without embarking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "upgradesTo": "Destroier Hover",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Destroier Hover",
+        "unitType": "Armored",
+        "cost": 1200,
+        "movement": 7,
+        "strength": 145,
+        "requiredTech": "Frotas Atmosfericas",
+        "uniques": [
+            "May travel on Water tiles without embarking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[+50]% Strength <when attacking>"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Fragata Antigravidade",
+        "unitType": "Armored",
+        "cost": 900,
+        "movement": 6,
+        "strength": 85,
+        "rangedStrength": 120,
+        "range": 2,
+        "requiredTech": "Propulsao Antigravidade",
+        "uniques": [
+            "May travel on Water tiles without embarking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "upgradesTo": "Cruzador Atmosferico",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Cruzador Atmosferico",
+        "unitType": "Armored",
+        "cost": 1350,
+        "movement": 5,
+        "strength": 115,
+        "rangedStrength": 155,
+        "range": 3,
+        "requiredTech": "Frotas Atmosfericas",
+        "uniques": [
+            "May travel on Water tiles without embarking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "upgradesTo": "Encouracado Atmosferico",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Encouracado Atmosferico",
+        "unitType": "Armored",
+        "cost": 1900,
+        "movement": 5,
+        "strength": 150,
+        "rangedStrength": 195,
+        "range": 3,
+        "requiredTech": "Frotas Atmosfericas",
+        "uniques": [
+            "May travel on Water tiles without embarking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[+33]% Strength <vs cities>"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Nave de Transporte Hover",
+        "unitType": "Armored",
+        "cost": 800,
+        "movement": 6,
+        "strength": 75,
+        "requiredTech": "Propulsao Antigravidade",
+        "uniques": [
+            "May travel on Water tiles without embarking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Can carry [3] [All] units",
+            "No defensive terrain bonus"
+        ],
+        "attackSound": "tankshot"
     }
 ]

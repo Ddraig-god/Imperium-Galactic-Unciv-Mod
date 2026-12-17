@@ -2,7 +2,7 @@
 
 Mod de extensão para o **Unciv** (o jogo 4X gratuito inspirado em Civilization), com identidade original do **Imperium Galactic**: impérios interestelares disputando uma galáxia, com o **Império da Humanidade** — liderado pela Imperatriz Helena Terranova — como protagonista.
 
-> Ouro = créditos na narrativa. Cidades = colônias/sistemas. Frotas espaciais substituem os exércitos terrestres na fase espacial do jogo.
+> Ouro = créditos na narrativa. Cidades = colônias/sistemas. Na fase espacial, frotas dominam o mar e o céu, um exército terrestre espacial conquista a terra e naves hover/antigravidade voam sobre terra e água.
 
 ## Tipo de mod: extensão (e por quê)
 
@@ -10,7 +10,7 @@ Este é um **mod de extensão** (`"isBaseRuleset": false` em `jsons/ModOptions.j
 
 Motivo: a documentação oficial de modding do Unciv recomenda começar por mods de extensão, porque um base ruleset precisa substituir tudo (terrenos, eras, nações, unidades, construções, tipos de unidade, geração de mapa etc.) e qualquer arquivo faltando pode quebrar a partida. Com a extensão, o jogo continua jogável do início ao fim: você desenvolve seu império normalmente e, ao chegar nas tecnologias de foguetes/satélites, abre a **árvore tecnológica espacial** com frotas, colônias orbitais e maravilhas galácticas.
 
-Limitação honesta dessa escolha: o mapa continua sendo o mapa normal do Unciv (continentes/oceanos), não um mapa literal de espaço com sistemas estelares. As naves usam os tipos navais/aéreos do jogo base (`Ranged Water`, `Melee Water`, `Fighter`, `Bomber`), então navegam pelo oceano e pelo ar. Um ruleset espacial completo com terrenos de espaço é o próximo passo possível (ver "Como expandir").
+Limitação honesta dessa escolha: o mapa continua sendo o mapa normal do Unciv (continentes/oceanos), não um mapa literal de espaço com sistemas estelares. As naves clássicas usam os tipos navais/aéreos do jogo base (`Ranged Water`, `Melee Water`, `Fighter`, `Bomber`), então navegam pelo oceano e pelo ar; a expansão terrestre adicionou exército de terra e naves hover que andam sobre terra e água (ver seção própria). Um ruleset espacial completo com terrenos de espaço é o próximo passo possível (ver "Como expandir").
 
 ## Conteúdo
 
@@ -23,8 +23,8 @@ Limitação honesta dessa escolha: o mapa continua sendo o mapa normal do Unciv 
   - **Coletivo Nortânia** — produção; construção única **Forja Vost**.
   - **Enxame Vexal** — mente coletiva; unidade única **Mente Vexal**.
   - **Liga dos Portos Livres** — comércio marítimo/interestelar.
-- **46 tecnologias espaciais** em 13 colunas novas da árvore depois da árvore do jogo base (Era Futura), entrando a partir de tecnologias do jogo base (*Rocketry* e *Satellites*). As 21 originais (Propulsão Orbital, Sensores Estelares, Colonização Orbital, Estaleiros Orbitais, Escudos Defletores, Mineração de Asteroides, Armas de Energia, Inteligência Artificial, Terraformação, Caças Estelares, Redes Neurais, Couraçados Espaciais, Fusão Antimatéria, Dobra Espacial, Império Galáctico e outras) ganharam uma **expansão focada em economia galáctica** com 16 tecnologias novas — Indústria Orbital Avançada, Logística Interestelar, Bancos Galácticos, Turismo Espacial, Mineração Profunda, Rotas de Dobra Comerciais, Crédito Galáctico, Corporações Interestelares, Energia de Fusão Comercial, Cadeias de Suprimento Galácticas, Mercado de Recursos, Administração de Colônias, Economia de Dados, Megaestruturas Econômicas, Padrão de Créditos Galácticos e Prosperidade Galáctica — mais a tecnologia de locomoção **Teleporte Quântico** (ver seção própria) e uma **expansão militar** com 8 tecnologias novas — Engenharia de Frotas, Armas de Destruição em Massa, Guerra Eletrônica, Defesa Planetária, Supercapitais, Singularidade Controlada, Enxames Autônomos e Matéria Estranha — que desbloqueiam as naves novas e as armas de destruição em massa (ver seção própria). Cada uma desbloqueia construções/unidades de verdade.
-- **35 unidades espaciais**: Sonda de Reconhecimento, Nave Colonizadora, Transporte Orbital, Corveta, Fragata, Caça Estelar, Cruzador, Encouraçado, **Supercruzador da Humanidade**, Porta-Naves Orbital, Nave de Suporte (cura adjacentes), Nave Furtiva (invisível a não-adjacentes), Bombardeiro Orbital, Destruidor de Asteroides, **Cargueiro Interestelar** (transporte econômico, carrega 3 unidades) e **Nave Mineradora** + 4 unidades únicas de império. A expansão militar adicionou 11 naves novas — **Interceptador Estelar** (intercepta ataques aéreos), **Drone de Combate** e **Enxame de Drones** (baratos, manutenção pela metade), **Destruidor Pesado**, **Cruzador de Batalha**, **Encouraçado de Nova Geração** (a capital genérica mais forte), **Nave-Mãe Orbital** (carrega 5 caças e repara adjacentes), **Nave de Cerco Orbital** (bônus contra cidades, fogo indireto), **Nave de Guerra Eletrônica** (intercepta e enxerga submarinos/furtivas), **Nave de Reparo Avançada** (cura 20 HP dos adjacentes) e **Nave Furtiva Avançada** (invisível, bônus de ataque) — e 4 **armas de destruição em massa** (ver seção própria). Custos/força/movimento/alcance progressivos por era, com cadeia de upgrades (Sonda → Caça, Corveta → Fragata → Cruzador → Encouraçado → Supercruzador).
+- **50 tecnologias espaciais** em 15 colunas novas da árvore depois da árvore do jogo base (Era Futura), entrando a partir de tecnologias do jogo base (*Rocketry* e *Satellites*). As 21 originais (Propulsão Orbital, Sensores Estelares, Colonização Orbital, Estaleiros Orbitais, Escudos Defletores, Mineração de Asteroides, Armas de Energia, Inteligência Artificial, Terraformação, Caças Estelares, Redes Neurais, Couraçados Espaciais, Fusão Antimatéria, Dobra Espacial, Império Galáctico e outras) ganharam uma **expansão focada em economia galáctica** com 16 tecnologias novas — Indústria Orbital Avançada, Logística Interestelar, Bancos Galácticos, Turismo Espacial, Mineração Profunda, Rotas de Dobra Comerciais, Crédito Galáctico, Corporações Interestelares, Energia de Fusão Comercial, Cadeias de Suprimento Galácticas, Mercado de Recursos, Administração de Colônias, Economia de Dados, Megaestruturas Econômicas, Padrão de Créditos Galácticos e Prosperidade Galáctica — mais a tecnologia de locomoção **Teleporte Quântico** (ver seção própria) e uma **expansão militar** com 8 tecnologias novas — Engenharia de Frotas, Armas de Destruição em Massa, Guerra Eletrônica, Defesa Planetária, Supercapitais, Singularidade Controlada, Enxames Autônomos e Matéria Estranha — que desbloqueiam as naves novas e as armas de destruição em massa (ver seção própria), e uma **expansão terrestre** com 4 tecnologias novas — Exoarmaduras e Mechs, Propulsão Antigravidade, Guerra Terrestre Orbital e Frotas Atmosféricas — que desbloqueiam o exército terrestre e as naves hover (ver seção própria). Cada uma desbloqueia construções/unidades de verdade.
+- **50 unidades espaciais**: Sonda de Reconhecimento, Nave Colonizadora, Transporte Orbital, Corveta, Fragata, Caça Estelar, Cruzador, Encouraçado, **Supercruzador da Humanidade**, Porta-Naves Orbital, Nave de Suporte (cura adjacentes), Nave Furtiva (invisível a não-adjacentes), Bombardeiro Orbital, Destruidor de Asteroides, **Cargueiro Interestelar** (transporte econômico, carrega 3 unidades) e **Nave Mineradora** + 4 unidades únicas de império. A expansão militar adicionou 11 naves novas — **Interceptador Estelar** (intercepta ataques aéreos), **Drone de Combate** e **Enxame de Drones** (baratos, manutenção pela metade), **Destruidor Pesado**, **Cruzador de Batalha**, **Encouraçado de Nova Geração** (a capital genérica mais forte), **Nave-Mãe Orbital** (carrega 5 caças e repara adjacentes), **Nave de Cerco Orbital** (bônus contra cidades, fogo indireto), **Nave de Guerra Eletrônica** (intercepta e enxerga submarinos/furtivas), **Nave de Reparo Avançada** (cura 20 HP dos adjacentes) e **Nave Furtiva Avançada** (invisível, bônus de ataque) — e 4 **armas de destruição em massa** (ver seção própria), mais **9 unidades terrestres** e **6 naves hover** da expansão terrestre (ver seção própria). Custos/força/movimento/alcance progressivos por era, com cadeia de upgrades (Sonda → Caça, Corveta → Fragata → Cruzador → Encouraçado → Supercruzador).
 - **46 construções**: Porto Espacial, Observatório Estelar, Cúpula Colonial, Estaleiro Orbital, Gerador de Escudos (defesa da cidade), Refinaria de Asteroides, Laboratório de Energia, Núcleo de IA, Jardins Terraformados, Hangar de Caças, Rede Neural Planetária, Arcologia Orbital, Docas de Couraçados, Reator de Antimatéria, Embaixada Galáctica, Portal de Dobra, as econômicas Fábrica Orbital, Centro de Logística, Banco Galáctico, Resort Orbital, Complexo de Mineração Profunda, Porto Franco Orbital (+25% de ouro das rotas comerciais), Bolsa de Valores Orbital, Sede Corporativa Interestelar, Usina de Fusão Comercial, Hub de Suprimento Galáctico (compras 15% mais baratas), Câmara de Comércio de Recursos, Ministério das Colônias, Centro de Dados Econômicos e **Portal de Teleporte**, maravilhas **Farol da Lua Eterno**, **Trono do Império Galáctico**, **Anel Orbital** e **Banco Central Galáctico**, maravilhas nacionais Academia de Almirantes, Sede Corporativa Interestelar, Capital Econômica Galáctica e **Arsenal de Antimatéria** (habilita as armas de destruição em massa), as defesas **Abrigo Planetário** e **Bateria Anti-Orbital**, 5 construções econômicas **cedo no jogo, exclusivas da dificuldade Sandbox** (Mercado de Créditos sem tecnologia, Casa de Crédito em Currency, Centro de Administração Colonial em Mathematics, Porto Comercial Livre em Compass e Observatório Econômico em Astronomy — ver seção Sandbox) + 2 construções únicas.
 - **6 recursos espaciais**: Titânio Estelar, Cristais de Dobra, Hélio-3, Antimatéria (estratégicos — exigidos pelas naves pesadas), Especiarias Estelares (luxo) e Dados Antigos (bônus de ciência), usando melhorias do jogo base (Mina, Plataforma Offshore, Plantação, Posto Comercial (*Trading post*)).
 - **Doutrina Estelar**: ramo de políticas espaciais (Exploração Profunda, Colonização Acelerada, Frotas Permanentes, Comércio Interestelar + finalizador).
@@ -65,6 +65,43 @@ Opção B — copiar a pasta manualmente:
 4. Jogue normalmente até pesquisar *Rocketry* e *Satellites*: a partir daí as tecnologias espaciais aparecem na árvore e liberam portos espaciais, frotas e colônias orbitais.
 
 > Dica: para ver o conteúdo espacial mais rápido, comece numa era mais avançada nas opções da partida, se a sua versão permitir.
+
+## Exército terrestre e naves hover — guerra na terra
+
+As naves clássicas do mod são navais/aéreas: não andam sobre a terra. Esta expansão resolve isso dos dois jeitos, sem converter as naves antigas (o papel naval continua igual):
+
+### Exército terrestre espacial (9 unidades, andam na terra e conquistam cidades)
+
+| Unidade | Tipo | Tecnologia | Papel |
+|---|---|---|---|
+| **Veículo de Reconhecimento Hover** | Scout | Sensores Estelares | Rápido (6 de movimento), ignora custo de terreno e enxerga +2 |
+| **Fuzileiros Espaciais** | Gunpowder | Armas de Energia | Infantaria de linha; melhora para a Infantaria de Armadura Orbital |
+| **Infantaria de Armadura Orbital** | Gunpowder | Exoarmaduras e Mechs | Infantaria pesada, +25% de força defendendo |
+| **Tanque de Plasma** | Armored | Blindagem Composta | Blindado rápido, ataca e continua andando; melhora para o Mech de Assalto |
+| **Mech de Assalto** | Armored | Exoarmaduras e Mechs | Mech de frente; melhora para o Mech Titã |
+| **Mech Titã** | Armored | Guerra Terrestre Orbital | Gigante caro e lento, +33% de força contra cidades |
+| **Artilharia Orbital Móvel** | Siege | Couraçados Espaciais | Alcance 3, fogo indireto e +200% contra cidades — bombardeia, **não conquista** cidade |
+| **Antiaérea Móvel** | Gunpowder | Guerra Eletrônica | Intercepta 100% dos ataques aéreos, bônus contra aeronaves e helicópteros |
+| **Engenheiro de Combate** | Gunpowder | Logística Orbital | Cura +15 HP das unidades adjacentes e saqueia sem custo de movimento |
+
+Todas são genéricas (os 8 impérios podem construir) e usam os tipos terrestres reais do jogo base, então recebem as promoções terrestres normais (Shock, Drill, Blitz, March etc.) mais as promoções do mod.
+
+### Naves hover/antigravidade (6 unidades, voam sobre terra E água)
+
+São unidades de tipo terrestre (`Armored`) com o *unique* oficial do Unciv **"May travel on Water tiles without embarking"** (viajar sobre a água sem embarcar), mais "All tiles cost 1 movement" (todo hexágono custa 1 de movimento) e "Ignores Zone of Control" (ignora zona de controle). Resultado: elas flutuam sobre o mapa inteiro — terra, costa e oceano — sem embarcar.
+
+| Unidade | Tecnologia | Conquista cidade? | Papel |
+|---|---|---|---|
+| **Corveta Hover** | Propulsão Antigravidade | **Sim** (corpo a corpo) | Hover de linha; melhora para o Destruidor Hover |
+| **Destruidor Hover** | Frotas Atmosféricas | **Sim** (corpo a corpo) | Rápido (7 de movimento), +50% de força atacando |
+| **Fragata Antigravidade** | Propulsão Antigravidade | Não — bombardeia (alcance 2) | Fogo de apoio; melhora para o Cruzador Atmosférico |
+| **Cruzador Atmosférico** | Frotas Atmosféricas | Não — bombardeia (alcance 3) | Fogo de apoio pesado; melhora para o Encouraçado Atmosférico |
+| **Encouraçado Atmosférico** | Frotas Atmosféricas | Não — bombardeia (alcance 3) | O maior bombardeiro hover, +33% contra cidades |
+| **Nave de Transporte Hover** | Propulsão Antigravidade | **Sim** (corpo a corpo) | Carrega até 3 unidades e leva a tropa por cima de terra e mar |
+
+Regra simples: hover **sem alcance** (corpo a corpo) conquista cidade; hover **com alcance** só bombardeia — leve uma unidade corpo a corpo junto para tomar a cidade. As promoções do mod (Motores de Dobra I, Escudos Reforçados, Artilharia de Precisão e Salto Quântico) também valem para as unidades terrestres e hover.
+
+Como testar: atualize o mod, crie partida nova (era avançada ajuda), pesquise até **Propulsão Antigravidade** (depois de Dobra Espacial + Logística Interestelar), construa uma Corveta Hover numa cidade do interior, mande ela andar pela terra até a costa e entrar no mar sem embarcar, e depois atacar uma cidade inimiga para conquistar. Se ela travar na costa ou não conquistar, mande print.
 
 ## Teleporte Quântico — teleporte entre cidades
 
@@ -154,13 +191,13 @@ Se você instalou pelo GitHub, não precisa baixar ZIP nem mexer em pasta:
 
 ## O que foi testado
 
-- **Validação estrutural com script Python**: sintaxe de todos os JSONs e referências cruzadas conferidas — pré-requisitos de tecnologias existem, unidades únicas apontam para nações existentes, construções referenciam tecnologias/construções existentes, recursos exigidos existem, cadeia de upgrades válida, cores RGB válidas, ramo de políticas com finalizador no formato exigido. Resultado: **OK** (8 nações, 46 tecnologias, 35 unidades, 46 construções, 6 recursos, 1 ramo de políticas, 5 promoções).
+- **Validação estrutural com script Python**: sintaxe de todos os JSONs e referências cruzadas conferidas — pré-requisitos de tecnologias existem, unidades únicas apontam para nações existentes, construções referenciam tecnologias/construções existentes, recursos exigidos existem, cadeia de upgrades válida, cores RGB válidas, ramo de políticas com finalizador no formato exigido. Resultado: **OK** (8 nações, 50 tecnologias, 50 unidades, 46 construções, 6 recursos, 1 ramo de políticas, 5 promoções).
 - Formato dos arquivos conferido na documentação oficial de modding do Unciv (estrutura `jsons/`, `ModOptions.json`, nomes de arquivos e campos, tipos de unidade atuais `Ranged Water`/`Melee Water`/`Fighter`/`Bomber`) e *uniques* apenas de modelos documentados do jogo base.
 - **Não foi testado dentro do jogo** (sem Unciv executável neste ambiente de criação): o carregamento real na sua versão e o balanceamento fino só se confirmam jogando. Se algo não aparecer ou der erro ao ativar, anote a mensagem e a versão do Unciv para corrigirmos.
 
 ## Limitações honestas
 
-- Mapa e terrenos são os do jogo base (sem terreno "espaço"); naves navegam como unidades navais/aéreas.
+- Mapa e terrenos são os do jogo base (sem terreno "espaço"); as naves clássicas navegam como unidades navais/aéreas e só as naves hover andam sobre terra e água.
 - A Nave Colonizadora é uma nave de transporte/colônia temática; fundar cidades continua sendo função do Colonizador (Settler) do jogo base.
 - Sem ícones/arte próprios nesta versão (ver Compatibilidade).
 - Personalidade de IA detalhada não foi incluída: a documentação indica que o sistema de personalidades ainda não está completo e pode quebrar mods; os impérios usam apenas a preferência de vitória documentada.
@@ -171,8 +208,8 @@ Se você instalou pelo GitHub, não precisa baixar ZIP nem mexer em pasta:
 Todos os arquivos ficam em `jsons/` e são JSON editável em qualquer editor de texto:
 
 - `Nations.json` — impérios, líderes, bônus, cores e cidades.
-- `Techs.json` — colunas/tecnologias espaciais (colunas 18–30, depois da árvore base, sem colidir com tecnologias do jogo base; colunas 24–27 são a expansão econômica + Teleporte Quântico, colunas 28–30 são a expansão militar e as armas de destruição em massa).
-- `Units.json` — naves (custo, força, movimento, alcance, `uniqueTo`, `replaces`, `upgradesTo`).
+- `Techs.json` — colunas/tecnologias espaciais (colunas 18–32, depois da árvore base, sem colidir com tecnologias do jogo base; colunas 24–27 são a expansão econômica + Teleporte Quântico, colunas 28–30 são a expansão militar e as armas de destruição em massa, colunas 31–32 são a expansão terrestre/hover).
+- `Units.json` — naves, exército terrestre e naves hover (custo, força, movimento, alcance, `uniqueTo`, `replaces`, `upgradesTo`).
 - `Buildings.json` — construções e maravilhas.
 - `TileResources.json` — recursos espaciais.
 - `Policies.json` — Doutrina Estelar.

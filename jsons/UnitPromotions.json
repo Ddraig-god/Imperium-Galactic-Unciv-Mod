@@ -6,7 +6,11 @@
         ],
         "unitTypes": [
             "Ranged Water",
-            "Melee Water"
+            "Melee Water",
+            "Armored",
+            "Gunpowder",
+            "Siege",
+            "Scout"
         ],
         "row": 1,
         "column": 27
@@ -18,7 +22,11 @@
         ],
         "unitTypes": [
             "Ranged Water",
-            "Melee Water"
+            "Melee Water",
+            "Armored",
+            "Gunpowder",
+            "Siege",
+            "Scout"
         ],
         "row": 1,
         "column": 28
@@ -29,7 +37,9 @@
             "[+15]% Strength <when attacking>"
         ],
         "unitTypes": [
-            "Ranged Water"
+            "Ranged Water",
+            "Siege",
+            "Armored"
         ],
         "row": 2,
         "column": 27,
@@ -58,7 +68,11 @@
             "Ranged Water",
             "Melee Water",
             "Fighter",
-            "Bomber"
+            "Bomber",
+            "Armored",
+            "Gunpowder",
+            "Siege",
+            "Scout"
         ],
         "row": 2,
         "column": 28,

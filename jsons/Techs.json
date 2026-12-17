@@ -463,5 +463,55 @@
                 ]
             }
         ]
+    },
+    {
+        "columnNumber": 31,
+        "era": "Future era",
+        "techCost": 27000,
+        "buildingCost": 4400,
+        "wonderCost": 8600,
+        "techs": [
+            {
+                "name": "Exoarmaduras e Mechs",
+                "row": 1,
+                "prerequisites": [
+                    "Blindagem Composta",
+                    "Inteligencia Artificial"
+                ]
+            },
+            {
+                "name": "Propulsao Antigravidade",
+                "row": 3,
+                "prerequisites": [
+                    "Dobra Espacial",
+                    "Logistica Interestelar"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 32,
+        "era": "Future era",
+        "techCost": 32000,
+        "buildingCost": 5200,
+        "wonderCost": 10200,
+        "techs": [
+            {
+                "name": "Guerra Terrestre Orbital",
+                "row": 1,
+                "prerequisites": [
+                    "Exoarmaduras e Mechs",
+                    "Armas de Energia"
+                ]
+            },
+            {
+                "name": "Frotas Atmosfericas",
+                "row": 3,
+                "prerequisites": [
+                    "Propulsao Antigravidade",
+                    "Engenharia de Frotas"
+                ]
+            }
+        ]
     }
 ]
