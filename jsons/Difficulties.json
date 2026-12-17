@@ -1,0 +1,37 @@
+[
+    {
+        "aiBuildingCostModifier": 3,
+        "aiBuildingMaintenanceModifier": 2,
+        "aiCityGrowthModifier": 3,
+        "aiCityStateBonusStartingUnits": [],
+        "aiDifficultyLevel": "Chieftain",
+        "aiFreeTechs": [],
+        "aiMajorCivBonusStartingUnits": [],
+        "aiUnhappinessModifier": 2,
+        "aiUnitCostModifier": 3,
+        "aiUnitMaintenanceModifier": 2,
+        "aiUnitSupplyModifier": 0,
+        "aiWonderCostModifier": 3,
+        "aisExchangeTechs": false,
+        "barbarianBonus": 2,
+        "barbarianSpawnDelay": 30,
+        "baseHappiness": 50,
+        "buildingCostModifier": 0.25,
+        "clearBarbarianCampReward": 200,
+        "extraHappinessPerLuxury": 3,
+        "name": "Sandbox",
+        "playerBonusStartingUnits": [
+            "Settler",
+            "Worker",
+            "Worker",
+            "Scout"
+        ],
+        "policyCostModifier": 0.25,
+        "researchCostModifier": 0.25,
+        "turnBarbariansCanEnterPlayerTiles": 10000,
+        "unhappinessModifier": 0.1,
+        "unitCostModifier": 0.25,
+        "unitSupplyBase": 50,
+        "unitSupplyPerCity": 10
+    }
+]

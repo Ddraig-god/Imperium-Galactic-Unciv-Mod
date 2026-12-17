@@ -29,6 +29,7 @@ Limitação honesta dessa escolha: o mapa continua sendo o mapa normal do Unciv 
 - **6 recursos espaciais**: Titânio Estelar, Cristais de Dobra, Hélio-3, Antimatéria (estratégicos — exigidos pelas naves pesadas), Especiarias Estelares (luxo) e Dados Antigos (bônus de ciência), usando melhorias do jogo base (Mina, Plataforma Offshore, Plantação, Posto Comercial).
 - **Doutrina Estelar**: ramo de políticas espaciais (Exploração Profunda, Colonização Acelerada, Frotas Permanentes, Comércio Interestelar + finalizador).
 - **4 promoções espaciais**: Motores de Dobra I, Escudos Reforçados, Artilharia de Precisão, Piloto Veterano.
+- **Dificuldade Sandbox** (`jsons/Difficulties.json`): modo livre para construir e testar sem pressão, bem mais fácil que a dificuldade mais fácil do jogo base. Ver a seção própria abaixo.
 
 Nomes internos em português (sem acentos, para evitar problemas de codificação/referência entre arquivos); os textos de apresentação dos líderes também estão em português.
 
@@ -65,6 +66,29 @@ Opção B — copiar a pasta manualmente:
 
 > Dica: para ver o conteúdo espacial mais rápido, comece numa era mais avançada nas opções da partida, se a sua versão permitir.
 
+## Dificuldade Sandbox
+
+Para jogar livre, construir seu império e testar as naves sem pressão, escolha a dificuldade **Sandbox** ao criar a partida nova (no seletor de dificuldade da tela de novo jogo, junto de Settler, Chieftain, Prince etc. — ela só aparece com este mod ativado).
+
+O que ela muda, em relação à dificuldade mais fácil do jogo base:
+
+- **Felicidade de sobra**: 50 de felicidade base, +3 por recurso de luxo e infelicidade reduzida a 10% do normal.
+- **Tudo bem mais barato para você**: pesquisa, unidades, construções e políticas custam 25% do preço normal.
+- **Exército grande sem sufoco**: limite de suprimento de unidades de 50 + 10 por cidade.
+- **Começo turbinado**: você já começa com 1 Colonizador (Settler), 2 Trabalhadores (Worker) e 1 Batedor (Scout) extras.
+- **IA bem enfraquecida**: cidades da IA crescem 3× mais devagar, unidades/construções/maravilhas dela custam 3× mais, manutenção 2× mais cara, infelicidade dela dobrada, sem tecnologias grátis, sem unidades iniciais extras e sem troca de tecnologias entre IAs.
+- **Bárbaros quase inofensivos**: você tem +200% de força contra eles, eles demoram 30 turnos a mais para começar a aparecer, não entram no seu território e limpar um acampamento rende 200 de ouro (créditos).
+
+É generosa de propósito, mas sem custo zero: a partida continua funcionando normalmente, só que a seu favor.
+
+### Como atualizar o mod (para receber a Sandbox e futuras novidades)
+
+Se você instalou pelo GitHub, não precisa baixar ZIP nem mexer em pasta:
+
+1. Abra o Unciv e toque em **Mods** na tela principal.
+2. Se aparecer opção de atualizar o mod Imperium Galactic, use ela. Se não aparecer, baixe de novo em **Download mod from URL** colando o mesmo endereço: `https://github.com/Ddraig-god/Imperium-Galactic-Unciv-Mod`
+3. Crie uma **partida nova** com o mod ativado e escolha a dificuldade **Sandbox** — dificuldades novas não entram em partidas já começadas.
+
 ## Compatibilidade
 
 - Feito para o ruleset base atual do Unciv (referencia tecnologias, tipos de unidade, terrenos e melhorias do jogo base pelos nomes oficiais).
@@ -96,6 +120,7 @@ Todos os arquivos ficam em `jsons/` e são JSON editável em qualquer editor de 
 - `TileResources.json` — recursos espaciais.
 - `Policies.json` — Doutrina Estelar.
 - `UnitPromotions.json` — promoções.
+- `Difficulties.json` — dificuldade Sandbox (modificadores do jogador, da IA e dos bárbaros).
 - `ModOptions.json` — opções do mod (`isBaseRuleset: false`).
 
 Próximos passos possíveis: ícones próprios (gerar o atlas na versão desktop), mais impérios, eventos/religiões espaciais, e a versão **base ruleset** completa com terrenos de espaço, eras espaciais próprias e mapa galáctico — maior, mas arriscada, por isso ficou como evolução e não como primeira entrega.
