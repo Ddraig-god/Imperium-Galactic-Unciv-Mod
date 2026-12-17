@@ -228,5 +228,31 @@
         ],
         "uniqueTo": "Enxame Vexal",
         "replaces": "Caca Estelar"
+    },
+    {
+        "name": "Cargueiro Interestelar",
+        "unitType": "Melee Water",
+        "cost": 650,
+        "movement": 7,
+        "strength": 60,
+        "requiredTech": "Logistica Interestelar",
+        "uniques": [
+            "Can carry [3] [All] units",
+            "Ignores terrain cost",
+            "Can move after attacking"
+        ]
+    },
+    {
+        "name": "Nave Mineradora",
+        "unitType": "Melee Water",
+        "cost": 800,
+        "movement": 6,
+        "strength": 85,
+        "requiredTech": "Mineracao Profunda",
+        "requiredResource": "Titanio Estelar",
+        "uniques": [
+            "No movement cost to pillage",
+            "Ignores terrain cost"
+        ]
     }
 ]

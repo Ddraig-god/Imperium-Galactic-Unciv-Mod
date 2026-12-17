@@ -189,5 +189,215 @@
         "maintenance": 2,
         "production": 5,
         "uniqueTo": "Coletivo Nortania"
+    },
+    {
+        "name": "Fabrica Orbital",
+        "cost": 1100,
+        "requiredTech": "Industria Orbital Avancada",
+        "maintenance": 4,
+        "production": 8,
+        "specialistSlots": {
+            "Engineer": 2
+        },
+        "uniques": [
+            "[+15]% Production when constructing [All] buildings [in this city]"
+        ],
+        "requiredBuilding": "Estaleiro Orbital"
+    },
+    {
+        "name": "Centro de Logistica",
+        "cost": 1000,
+        "requiredTech": "Logistica Interestelar",
+        "maintenance": 3,
+        "gold": 4,
+        "production": 3,
+        "uniques": [
+            "Connects trade routes over water"
+        ]
+    },
+    {
+        "name": "Banco Galactico",
+        "cost": 1100,
+        "requiredTech": "Bancos Galacticos",
+        "maintenance": 3,
+        "gold": 6,
+        "specialistSlots": {
+            "Merchant": 2
+        },
+        "percentStatBonus": {
+            "gold": 25
+        },
+        "requiredBuilding": "Embaixada Galactica"
+    },
+    {
+        "name": "Resort Orbital",
+        "cost": 1050,
+        "requiredTech": "Turismo Espacial",
+        "maintenance": 3,
+        "gold": 5,
+        "culture": 4,
+        "happiness": 3,
+        "specialistSlots": {
+            "Artist": 1
+        }
+    },
+    {
+        "name": "Complexo de Mineracao Profunda",
+        "cost": 1300,
+        "requiredTech": "Mineracao Profunda",
+        "maintenance": 4,
+        "production": 10,
+        "gold": 3,
+        "specialistSlots": {
+            "Engineer": 2
+        },
+        "requiredBuilding": "Refinaria de Asteroides"
+    },
+    {
+        "name": "Porto Franco Orbital",
+        "cost": 1250,
+        "requiredTech": "Rotas de Dobra Comerciais",
+        "maintenance": 3,
+        "gold": 6,
+        "uniques": [
+            "[+25]% [Gold] from Trade Routes",
+            "Connects trade routes over water"
+        ],
+        "requiredBuilding": "Centro de Logistica"
+    },
+    {
+        "name": "Bolsa de Valores Orbital",
+        "cost": 1400,
+        "requiredTech": "Credito Galactico",
+        "maintenance": 4,
+        "gold": 8,
+        "specialistSlots": {
+            "Merchant": 2
+        },
+        "percentStatBonus": {
+            "gold": 33
+        },
+        "requiredBuilding": "Banco Galactico"
+    },
+    {
+        "name": "Sede Corporativa Interestelar",
+        "cost": 1600,
+        "requiredTech": "Corporacoes Interestelares",
+        "maintenance": 4,
+        "gold": 10,
+        "production": 4,
+        "happiness": 2,
+        "isNationalWonder": true,
+        "quote": "Onde as rotas terminam, os contratos comecam."
+    },
+    {
+        "name": "Usina de Fusao Comercial",
+        "cost": 1700,
+        "requiredTech": "Energia de Fusao Comercial",
+        "maintenance": 5,
+        "production": 12,
+        "gold": 4,
+        "science": 3,
+        "requiredBuilding": "Reator de Antimateria"
+    },
+    {
+        "name": "Hub de Suprimento Galactico",
+        "cost": 1550,
+        "requiredTech": "Cadeias de Suprimento Galacticas",
+        "maintenance": 4,
+        "gold": 5,
+        "production": 5,
+        "uniques": [
+            "[Gold] cost of purchasing items in cities [-15]%"
+        ],
+        "requiredBuilding": "Porto Franco Orbital"
+    },
+    {
+        "name": "Camara de Comercio de Recursos",
+        "cost": 1600,
+        "requiredTech": "Mercado de Recursos",
+        "maintenance": 4,
+        "gold": 8,
+        "uniques": [
+            "Provides 1 extra copy of each improved luxury resource near this City"
+        ],
+        "requiredBuilding": "Bolsa de Valores Orbital"
+    },
+    {
+        "name": "Ministerio das Colonias",
+        "cost": 1500,
+        "requiredTech": "Administracao de Colonias",
+        "maintenance": 3,
+        "gold": 4,
+        "culture": 3,
+        "happiness": 4,
+        "uniques": [
+            "[-10]% Unhappiness from [Population] [in all non-occupied cities]"
+        ]
+    },
+    {
+        "name": "Centro de Dados Economicos",
+        "cost": 1550,
+        "requiredTech": "Economia de Dados",
+        "maintenance": 4,
+        "gold": 6,
+        "science": 8,
+        "specialistSlots": {
+            "Merchant": 1,
+            "Scientist": 1
+        },
+        "percentStatBonus": {
+            "gold": 15
+        }
+    },
+    {
+        "name": "Anel Orbital",
+        "cost": 3200,
+        "requiredTech": "Megaestruturas Economicas",
+        "maintenance": 0,
+        "gold": 12,
+        "production": 10,
+        "culture": 6,
+        "happiness": 5,
+        "isWonder": true,
+        "quote": "Um anel de luz ao redor do mundo, e cada janela acesa e um porto."
+    },
+    {
+        "name": "Banco Central Galactico",
+        "cost": 3400,
+        "requiredTech": "Padrao de Creditos Galacticos",
+        "maintenance": 0,
+        "gold": 15,
+        "culture": 5,
+        "happiness": 4,
+        "percentStatBonus": {
+            "gold": 25
+        },
+        "isWonder": true,
+        "quote": "Uma moeda, mil mundos, uma so promessa."
+    },
+    {
+        "name": "Capital Economica Galactica",
+        "cost": 2600,
+        "requiredTech": "Prosperidade Galactica",
+        "maintenance": 5,
+        "gold": 12,
+        "production": 6,
+        "culture": 6,
+        "happiness": 5,
+        "isNationalWonder": true,
+        "quote": "Todas as rotas levam a capital."
+    },
+    {
+        "name": "Portal de Teleporte",
+        "cost": 1800,
+        "requiredTech": "Teleporte Quantico",
+        "maintenance": 6,
+        "gold": 3,
+        "science": 4,
+        "uniques": [
+            "All newly-trained [relevant] units [in this city] receive the [Salto Quantico] promotion"
+        ],
+        "requiredBuilding": "Portal de Dobra"
     }
 ]

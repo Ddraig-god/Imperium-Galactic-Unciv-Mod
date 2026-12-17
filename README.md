@@ -23,12 +23,12 @@ Limitação honesta dessa escolha: o mapa continua sendo o mapa normal do Unciv 
   - **Coletivo Nortânia** — produção; construção única **Forja Vost**.
   - **Enxame Vexal** — mente coletiva; unidade única **Mente Vexal**.
   - **Liga dos Portos Livres** — comércio marítimo/interestelar.
-- **21 tecnologias espaciais** em 6 colunas novas da árvore depois da árvore do jogo base (Era Futura), entrando a partir de tecnologias do jogo base (*Rocketry* e *Satellites*): Propulsão Orbital, Sensores Estelares, Colonização Orbital, Estaleiros Orbitais, Escudos Defletores, Mineração de Asteroides, Armas de Energia, Inteligência Artificial, Terraformação, Caças Estelares, Redes Neurais, Couraçados Espaciais, Fusão Antimatéria, Dobra Espacial, Império Galáctico e outras. Cada uma desbloqueia unidades/construções de verdade.
-- **18 unidades espaciais**: Sonda de Reconhecimento, Nave Colonizadora, Transporte Orbital, Corveta, Fragata, Caça Estelar, Cruzador, Encouraçado, **Supercruzador da Humanidade**, Porta-Naves Orbital, Nave de Suporte (cura adjacentes), Nave Furtiva (invisível a não-adjacentes), Bombardeiro Orbital, Destruidor de Asteroides + 4 unidades únicas de império. Custos/força/movimento/alcance progressivos por era, com cadeia de upgrades (Sonda → Caça, Corveta → Fragata → Cruzador → Encouraçado → Supercruzador).
-- **21 construções**: Porto Espacial, Observatório Estelar, Cúpula Colonial, Estaleiro Orbital, Gerador de Escudos (defesa da cidade), Refinaria de Asteroides, Laboratório de Energia, Núcleo de IA, Jardins Terraformados, Hangar de Caças, Rede Neural Planetária, Arcologia Orbital, Docas de Couraçados, Reator de Antimatéria, Embaixada Galáctica, Portal de Dobra, maravilhas **Farol da Lua Eterno** e **Trono do Império Galáctico**, maravilha nacional Academia de Almirantes + 2 construções únicas.
+- **38 tecnologias espaciais** em 10 colunas novas da árvore depois da árvore do jogo base (Era Futura), entrando a partir de tecnologias do jogo base (*Rocketry* e *Satellites*). As 21 originais (Propulsão Orbital, Sensores Estelares, Colonização Orbital, Estaleiros Orbitais, Escudos Defletores, Mineração de Asteroides, Armas de Energia, Inteligência Artificial, Terraformação, Caças Estelares, Redes Neurais, Couraçados Espaciais, Fusão Antimatéria, Dobra Espacial, Império Galáctico e outras) ganharam uma **expansão focada em economia galáctica** com 16 tecnologias novas — Indústria Orbital Avançada, Logística Interestelar, Bancos Galácticos, Turismo Espacial, Mineração Profunda, Rotas de Dobra Comerciais, Crédito Galáctico, Corporações Interestelares, Energia de Fusão Comercial, Cadeias de Suprimento Galácticas, Mercado de Recursos, Administração de Colônias, Economia de Dados, Megaestruturas Econômicas, Padrão de Créditos Galácticos e Prosperidade Galáctica — mais a tecnologia de locomoção **Teleporte Quântico** (ver seção própria). Cada uma desbloqueia construções/unidades de verdade.
+- **20 unidades espaciais**: Sonda de Reconhecimento, Nave Colonizadora, Transporte Orbital, Corveta, Fragata, Caça Estelar, Cruzador, Encouraçado, **Supercruzador da Humanidade**, Porta-Naves Orbital, Nave de Suporte (cura adjacentes), Nave Furtiva (invisível a não-adjacentes), Bombardeiro Orbital, Destruidor de Asteroides, **Cargueiro Interestelar** (transporte econômico, carrega 3 unidades) e **Nave Mineradora** + 4 unidades únicas de império. Custos/força/movimento/alcance progressivos por era, com cadeia de upgrades (Sonda → Caça, Corveta → Fragata → Cruzador → Encouraçado → Supercruzador).
+- **38 construções**: Porto Espacial, Observatório Estelar, Cúpula Colonial, Estaleiro Orbital, Gerador de Escudos (defesa da cidade), Refinaria de Asteroides, Laboratório de Energia, Núcleo de IA, Jardins Terraformados, Hangar de Caças, Rede Neural Planetária, Arcologia Orbital, Docas de Couraçados, Reator de Antimatéria, Embaixada Galáctica, Portal de Dobra, as econômicas Fábrica Orbital, Centro de Logística, Banco Galáctico, Resort Orbital, Complexo de Mineração Profunda, Porto Franco Orbital (+25% de ouro das rotas comerciais), Bolsa de Valores Orbital, Sede Corporativa Interestelar, Usina de Fusão Comercial, Hub de Suprimento Galáctico (compras 15% mais baratas), Câmara de Comércio de Recursos, Ministério das Colônias, Centro de Dados Econômicos e **Portal de Teleporte**, maravilhas **Farol da Lua Eterno**, **Trono do Império Galáctico**, **Anel Orbital** e **Banco Central Galáctico**, maravilhas nacionais Academia de Almirantes, Sede Corporativa Interestelar e Capital Econômica Galáctica + 2 construções únicas.
 - **6 recursos espaciais**: Titânio Estelar, Cristais de Dobra, Hélio-3, Antimatéria (estratégicos — exigidos pelas naves pesadas), Especiarias Estelares (luxo) e Dados Antigos (bônus de ciência), usando melhorias do jogo base (Mina, Plataforma Offshore, Plantação, Posto Comercial (*Trading post*)).
 - **Doutrina Estelar**: ramo de políticas espaciais (Exploração Profunda, Colonização Acelerada, Frotas Permanentes, Comércio Interestelar + finalizador).
-- **4 promoções espaciais**: Motores de Dobra I, Escudos Reforçados, Artilharia de Precisão, Piloto Veterano.
+- **5 promoções espaciais**: Motores de Dobra I, Escudos Reforçados, Artilharia de Precisão, Piloto Veterano e **Salto Quântico** (teleporte entre cidades, ver abaixo).
 - **Dificuldade Sandbox** (`jsons/Difficulties.json`): modo livre para construir e testar sem pressão, bem mais fácil que a dificuldade mais fácil do jogo base. Ver a seção própria abaixo.
 
 Nomes internos em português (sem acentos, para evitar problemas de codificação/referência entre arquivos); os textos de apresentação dos líderes também estão em português.
@@ -66,6 +66,18 @@ Opção B — copiar a pasta manualmente:
 
 > Dica: para ver o conteúdo espacial mais rápido, comece numa era mais avançada nas opções da partida, se a sua versão permitir.
 
+## Teleporte Quântico — teleporte entre cidades
+
+A tecnologia **Teleporte Quântico** (depois de Dobra Espacial + Logística Interestelar) desbloqueia a construção **Portal de Teleporte** (exige Portal de Dobra na cidade; custo alto e manutenção de 6, porque é poderosa).
+
+Como funciona de verdade no jogo: o Unciv não tem um botão de "teleportar qualquer unidade" nem aeroporto estilo Civilization; a mecânica real que ele suporta é o **salto (paradrop)** — a mesma do Grande Almirante de trocar de porto. O mod usa essa mecânica assim:
+
+1. Construa o **Portal de Teleporte** nas cidades entre as quais quer teleportar (as duas pontas).
+2. Unidades **treinadas numa cidade com portal** já nascem com a promoção **Salto Quântico**. Unidades antigas podem escolher essa promoção ao subir de nível (depois de Motores de Dobra I).
+3. Com a unidade **no centro de uma cidade sua**, use a ação de salto/teleporte dela e escolha o centro de outra cidade costeira sua a até **30 hexágonos** de distância: ela aparece lá instantaneamente, no mesmo turno.
+
+Limitações honestas: só funciona de cidade para cidade (não para qualquer hexágono), a cidade de destino precisa ser costeira (limitação da mecânica de salto do jogo base, e as naves são unidades aquáticas/aéreas), alcance máximo de 30 hexágonos, e unidades já existentes só teleportam depois de ganhar a promoção ao subir de nível.
+
 ## Dificuldade Sandbox
 
 Para jogar livre, construir seu império e testar as naves sem pressão, escolha a dificuldade **Sandbox** ao criar a partida nova (no seletor de dificuldade da tela de novo jogo, junto de Settler, Chieftain, Prince etc. — ela só aparece com este mod ativado).
@@ -97,7 +109,7 @@ Se você instalou pelo GitHub, não precisa baixar ZIP nem mexer em pasta:
 
 ## O que foi testado
 
-- **Validação estrutural com script Python**: sintaxe de todos os JSONs e referências cruzadas conferidas — pré-requisitos de tecnologias existem, unidades únicas apontam para nações existentes, construções referenciam tecnologias/construções existentes, recursos exigidos existem, cadeia de upgrades válida, cores RGB válidas, ramo de políticas com finalizador no formato exigido. Resultado: **OK** (8 nações, 21 tecnologias, 18 unidades, 21 construções, 6 recursos, 1 ramo de políticas, 4 promoções).
+- **Validação estrutural com script Python**: sintaxe de todos os JSONs e referências cruzadas conferidas — pré-requisitos de tecnologias existem, unidades únicas apontam para nações existentes, construções referenciam tecnologias/construções existentes, recursos exigidos existem, cadeia de upgrades válida, cores RGB válidas, ramo de políticas com finalizador no formato exigido. Resultado: **OK** (8 nações, 38 tecnologias, 20 unidades, 38 construções, 6 recursos, 1 ramo de políticas, 5 promoções).
 - Formato dos arquivos conferido na documentação oficial de modding do Unciv (estrutura `jsons/`, `ModOptions.json`, nomes de arquivos e campos, tipos de unidade atuais `Ranged Water`/`Melee Water`/`Fighter`/`Bomber`) e *uniques* apenas de modelos documentados do jogo base.
 - **Não foi testado dentro do jogo** (sem Unciv executável neste ambiente de criação): o carregamento real na sua versão e o balanceamento fino só se confirmam jogando. Se algo não aparecer ou der erro ao ativar, anote a mensagem e a versão do Unciv para corrigirmos.
 
@@ -114,7 +126,7 @@ Se você instalou pelo GitHub, não precisa baixar ZIP nem mexer em pasta:
 Todos os arquivos ficam em `jsons/` e são JSON editável em qualquer editor de texto:
 
 - `Nations.json` — impérios, líderes, bônus, cores e cidades.
-- `Techs.json` — colunas/tecnologias espaciais (colunas 18–23, depois da árvore base, sem colidir com tecnologias do jogo base).
+- `Techs.json` — colunas/tecnologias espaciais (colunas 18–27, depois da árvore base, sem colidir com tecnologias do jogo base; colunas 24–27 são a expansão econômica + Teleporte Quântico).
 - `Units.json` — naves (custo, força, movimento, alcance, `uniqueTo`, `replaces`, `upgradesTo`).
 - `Buildings.json` — construções e maravilhas.
 - `TileResources.json` — recursos espaciais.

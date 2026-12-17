@@ -204,5 +204,173 @@
                 ]
             }
         ]
+    },
+    {
+        "columnNumber": 24,
+        "era": "Future era",
+        "techCost": 8000,
+        "buildingCost": 1400,
+        "wonderCost": 2600,
+        "techs": [
+            {
+                "name": "Industria Orbital Avancada",
+                "row": 1,
+                "prerequisites": [
+                    "Estaleiros Orbitais",
+                    "Mineracao de Asteroides"
+                ]
+            },
+            {
+                "name": "Logistica Interestelar",
+                "row": 2,
+                "prerequisites": [
+                    "Logistica Orbital"
+                ]
+            },
+            {
+                "name": "Bancos Galacticos",
+                "row": 3,
+                "prerequisites": [
+                    "Diplomacia Galactica"
+                ]
+            },
+            {
+                "name": "Turismo Espacial",
+                "row": 4,
+                "prerequisites": [
+                    "Cupulas Habitacionais"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 25,
+        "era": "Future era",
+        "techCost": 9500,
+        "buildingCost": 1600,
+        "wonderCost": 3000,
+        "techs": [
+            {
+                "name": "Mineracao Profunda",
+                "row": 1,
+                "prerequisites": [
+                    "Industria Orbital Avancada"
+                ]
+            },
+            {
+                "name": "Rotas de Dobra Comerciais",
+                "row": 2,
+                "prerequisites": [
+                    "Logistica Interestelar",
+                    "Dobra Espacial"
+                ]
+            },
+            {
+                "name": "Credito Galactico",
+                "row": 3,
+                "prerequisites": [
+                    "Bancos Galacticos"
+                ]
+            },
+            {
+                "name": "Corporacoes Interestelares",
+                "row": 4,
+                "prerequisites": [
+                    "Turismo Espacial",
+                    "Bancos Galacticos"
+                ]
+            },
+            {
+                "name": "Teleporte Quantico",
+                "row": 5,
+                "prerequisites": [
+                    "Dobra Espacial",
+                    "Logistica Interestelar"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 26,
+        "era": "Future era",
+        "techCost": 11500,
+        "buildingCost": 1850,
+        "wonderCost": 3500,
+        "techs": [
+            {
+                "name": "Energia de Fusao Comercial",
+                "row": 1,
+                "prerequisites": [
+                    "Mineracao Profunda",
+                    "Fusao Antimateria"
+                ]
+            },
+            {
+                "name": "Cadeias de Suprimento Galacticas",
+                "row": 2,
+                "prerequisites": [
+                    "Rotas de Dobra Comerciais"
+                ]
+            },
+            {
+                "name": "Mercado de Recursos",
+                "row": 3,
+                "prerequisites": [
+                    "Credito Galactico"
+                ]
+            },
+            {
+                "name": "Administracao de Colonias",
+                "row": 4,
+                "prerequisites": [
+                    "Corporacoes Interestelares"
+                ]
+            },
+            {
+                "name": "Economia de Dados",
+                "row": 5,
+                "prerequisites": [
+                    "Redes Neurais",
+                    "Credito Galactico"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 27,
+        "era": "Future era",
+        "techCost": 14000,
+        "buildingCost": 2200,
+        "wonderCost": 4200,
+        "techs": [
+            {
+                "name": "Megaestruturas Economicas",
+                "row": 1,
+                "prerequisites": [
+                    "Energia de Fusao Comercial",
+                    "Cadeias de Suprimento Galacticas"
+                ]
+            },
+            {
+                "name": "Padrao de Creditos Galacticos",
+                "row": 3,
+                "prerequisites": [
+                    "Mercado de Recursos",
+                    "Administracao de Colonias"
+                ]
+            },
+            {
+                "name": "Prosperidade Galactica",
+                "row": 4,
+                "prerequisites": [
+                    "Megaestruturas Economicas",
+                    "Padrao de Creditos Galacticos",
+                    "Economia de Dados"
+                ],
+                "uniques": [
+                    "Empire enters a [12]-turn Golden Age"
+                ]
+            }
+        ]
     }
 ]

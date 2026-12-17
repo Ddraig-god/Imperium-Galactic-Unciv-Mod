@@ -48,5 +48,22 @@
         ],
         "row": 1,
         "column": 29
+    },
+    {
+        "name": "Salto Quantico",
+        "uniques": [
+            "May Paradrop to [{your} {Coastal} {City center}] tiles up to [30] tiles away <in [City center] tiles>"
+        ],
+        "unitTypes": [
+            "Ranged Water",
+            "Melee Water",
+            "Fighter",
+            "Bomber"
+        ],
+        "row": 2,
+        "column": 28,
+        "prerequisites": [
+            "Motores de Dobra I"
+        ]
     }
 ]
